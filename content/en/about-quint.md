@@ -1,0 +1,15 @@
+---
+title: About Quint
+permalink: /en/about-quint/
+tegenhanger: /nl/over-quint/
+beschrijving: Quint Snel, trained at the ALO, NGF sports massage and SOMI medical massage.
+---
+<div class="foto">Portrait of Quint <span class="todo">to follow</span></div>
+
+I am Quint Snel. For more than twenty-five years I have worked with bodies: from professional athletes to office workers, from children to older people, and people with disabilities.
+
+I graduated from the Dutch Academy of Physical Education (ALO) and earned my sports massage diploma (NGF) in 1998. Sports care massage followed in 2017. I also trained in medical massage at the Science of Massage Institute (SOMI) in the United States.
+
+What makes my work different: I do not only treat you, I teach you to do it yourself. That is how Micro-Yoga came about, a way to release tension and stay supple during your everyday life.
+
+I work from a practice in The Hague.
