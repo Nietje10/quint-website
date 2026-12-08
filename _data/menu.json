@@ -1,0 +1,20 @@
+{
+  "nl": [
+    { "titel": "Home", "url": "/nl/" },
+    { "titel": "Behandelingen", "url": "/nl/behandelingen/" },
+    { "titel": "Hoofdpijn", "url": "/nl/hoofdpijn/" },
+    { "titel": "Micro-Yoga", "url": "/nl/micro-yoga/" },
+    { "titel": "Over Quint", "url": "/nl/over-quint/" },
+    { "titel": "Tarieven", "url": "/nl/tarieven/" },
+    { "titel": "Contact", "url": "/nl/contact/" }
+  ],
+  "en": [
+    { "titel": "Home", "url": "/en/" },
+    { "titel": "Treatments", "url": "/en/treatments/" },
+    { "titel": "Headaches", "url": "/en/headaches/" },
+    { "titel": "Micro-Yoga", "url": "/en/micro-yoga/" },
+    { "titel": "About Quint", "url": "/en/about-quint/" },
+    { "titel": "Prices", "url": "/en/prices/" },
+    { "titel": "Contact", "url": "/en/contact/" }
+  ]
+}
