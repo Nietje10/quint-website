@@ -3,7 +3,7 @@
   { "naam_nl": "Ontspanningsmassage", "naam_en": "Relaxation massage", "duur": "60 min", "prijs_nl": "€60", "prijs_en": "€60" },
   { "naam_nl": "Medische massage", "naam_en": "Medical massage", "duur": "", "prijs_nl": "vanaf €40", "prijs_en": "from €40" },
   { "naam_nl": "Sportmassage", "naam_en": "Sports massage", "duur": "", "prijs_nl": "vanaf €37,50", "prijs_en": "from €37.50" },
-  { "naam_nl": "Micro-Yoga kennismaking (2-3 sessies)", "naam_en": "Micro-Yoga introduction (2-3 sessions)", "duur": "", "prijs_nl": "[prijs]", "prijs_en": "[price]" },
-  { "naam_nl": "Micro-Yoga traject (8-12 sessies)", "naam_en": "Micro-Yoga programme (8-12 sessions)", "duur": "", "prijs_nl": "[prijs]", "prijs_en": "[price]" },
-  { "naam_nl": "Workshop zelfmassage (groep)", "naam_en": "Self-massage workshop (group)", "duur": "1-2 uur", "prijs_nl": "[prijs p.p.]", "prijs_en": "[price p.p.]" }
+  { "naam_nl": "Micro-Yoga kennismaking (3 sessies)", "naam_en": "Micro-Yoga introduction (3 sessions)", "duur": "", "prijs_nl": "€160", "prijs_en": "€160" },
+  { "naam_nl": "Micro-Yoga traject (10 sessies)", "naam_en": "Micro-Yoga programme (10 sessions)", "duur": "", "prijs_nl": "€580", "prijs_en": "€580" },
+  { "naam_nl": "Workshop zelfmassage (groep)", "naam_en": "Self-massage workshop (group)", "duur": "1-2 uur", "duur_en": "1-2 hours", "prijs_nl": "€50-80 p.p.", "prijs_en": "€50-80 p.p." }
 ]
