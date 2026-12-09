@@ -1,13 +1,20 @@
 ---
-title: Contact
+title: Contact and booking
 permalink: /en/contact/
 tegenhanger: /nl/contact/
-beschrijving: Contact details and address of the practice in The Hague.
-knop: Book an appointment
+beschrijving: Contact, addresses and booking in Amsterdam, The Hague and Uffelte.
 ---
-- Phone and WhatsApp: <a href="tel:+31614134617">+31 6 14134617</a>
-- Email: <a href="mailto:info@micro-yoga.com">info@micro-yoga.com</a>
-- Practice: <span class="todo">address</span>, The Hague
-- Chamber of Commerce: <span class="todo">number</span>
+You book directly with me. Send a text message or an email with your name, what is bothering you, and which location and days suit you. Prefer to talk first? Feel free to call.
 
-Prefer to talk first before booking? Feel free to call, WhatsApp or email.
+- Call or text: <span data-c="NzE2NDMxNDE2MTMr" data-soort="tel">(number appears here)</span>
+- Email: <span data-c="bW9jLmxpYW1nQGtjaXVxdG5pdXE=" data-soort="mail">(email address appears here)</span>
+
+## Where
+
+<div class="adressen">
+<div class="blok"><h3>Amsterdam</h3><p>Hoek van Hollandstraat 43-4<br>1059 ES Amsterdam</p><p>Monday, Tuesday and Wednesday</p></div>
+<div class="blok"><h3>The Hague</h3><p>Rietzangerlaan 2a<br>2566 SV The Hague (Vogelwijk)</p><p>Often weekly, and in any case every first Sunday of the month</p></div>
+<div class="blok"><h3>Drenthe</h3><p>Winkelsteeg 5<br>7975 PV Uffelte</p><p>Often at weekends</p></div>
+</div>
+
+Chamber of Commerce (KvK) 34340802

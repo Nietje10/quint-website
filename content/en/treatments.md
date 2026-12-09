@@ -2,7 +2,7 @@
 title: Treatments
 permalink: /en/treatments/
 tegenhanger: /nl/behandelingen/
-beschrijving: Medical massage, sports massage and relaxation massage in The Hague.
+beschrijving: Medical massage, sports massage and relaxation massage in Amsterdam, The Hague and Drenthe.
 knop: Book an appointment
 ---
 ## Medical massage
@@ -23,14 +23,14 @@ Medical massage can help with, among other things:
 
 Every treatment ends with exercises for at home: self-massage, stretches or small changes in how you sit, stand or work. That way you contribute to the result yourself.
 
-I trained in medical massage at the Science of Massage Institute (SOMI) in the United States.
+I am a Certified Medical Massage Practitioner (CMMP), trained at the Science of Massage Institute (SOMI) in the United States. <span class="todo">Quint: a photo of your certificate can go here</span>
 
 ## Sports massage
 
-For athletes who want to prevent injuries or recover faster after training or competition. Taping is also available.
+For athletes who want to recover faster after training or competition, or prevent injuries. I have 15 years of experience in top-level sport. Taping is of course also available.
 
 ## Relaxation massage
 
-A full-body massage to unwind. Good for stress, and for when your body needs a break.
+A full-body massage aimed at balancing your sympathetic and parasympathetic nervous system. So you can unwind and let go of tension. Good for stress, and for when your body needs a break.
 
-<p class="let-op"><strong>Important:</strong> medical massage does not replace treatment by a doctor or physiotherapist. If you have a serious or unclear complaint, please consult your GP first.</p>
+<p class="let-op"><strong>Important:</strong> medical massage does not replace treatment by a doctor or physiotherapist. If you have a serious or unclear complaint, please consult your GP first. After that you are very welcome for a medical massage.</p>
