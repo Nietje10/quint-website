@@ -9,20 +9,23 @@
 <link rel="stylesheet" href="/css/stijl.css">
 </head>
 <body>
+{% set afspraak = "/" + taal + "/contact/" %}
 {% if site.concept %}<div class="concept">{% if taal == "nl" %}Voorlopige versie, nog niet af. Gele stukjes moet Quint nog invullen.{% else %}Draft version, not finished. Yellow parts still need to be filled in.{% endif %}</div>{% endif %}
 <header class="kop">
   <div class="binnen bovenrij">
-    <a class="merk" href="/{{ taal }}/"><svg viewBox="0 0 48 48" fill="none" stroke="#b08a52" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="11" r="3.2"/><path d="M24 17v14"/><path d="M24 22c-4-1-7-3.5-9-7M24 22c4-1 7-3.5 9-7"/><path d="M24 31c-3-5-8-7-13-7 1 6 6 10 13 10s12-4 13-10c-5 0-10 2-13 7z"/><path d="M8 40h32"/></svg><span class="tekst"><span class="naam">{{ site.naam }}</span><span class="sub">{% if taal == "nl" %}{{ site.ondertitel_nl }}{% else %}{{ site.ondertitel_en }}{% endif %}</span></span></a>
+    <a class="merk" href="/{{ taal }}/"><svg viewBox="0 0 48 48" fill="none" stroke="#8a6a2e" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="11" r="3.2"/><path d="M24 17v14"/><path d="M24 22c-4-1-7-3.5-9-7M24 22c4-1 7-3.5 9-7"/><path d="M24 31c-3-5-8-7-13-7 1 6 6 10 13 10s12-4 13-10c-5 0-10 2-13 7z"/><path d="M8 40h32"/></svg><span class="tekst"><span class="naam">{{ site.naam }}</span><span class="sub">{% if taal == "nl" %}{{ site.ondertitel_nl }}{% else %}{{ site.ondertitel_en }}{% endif %}</span></span></a>
     <a class="taal" href="{{ tegenhanger }}">{% if taal == "nl" %}English{% else %}Nederlands{% endif %}</a>
   </div>
   <nav class="binnen menu">{% for m in menu[taal] %}<a href="{{ m.url }}"{% if m.url == page.url %} class="actief"{% endif %}>{{ m.titel }}</a>{% endfor %}</nav>
 </header>
 {% if held %}
-<section class="held"><div class="binnen">
+<section class="held"><div class="binnen heldrij">
+  <img class="portret" src="/img/quint-portret.jpg" alt="Quint Snel" width="300" height="300">
+  <div class="heldtekst">
   <h1>{{ held.kop }}</h1>
   <p>{{ held.tekst }}</p>
-  <p class="knoppen"><a class="knop" href="{{ site.boeklink }}">{% if taal == "nl" %}Afspraak maken{% else %}Book an appointment{% endif %}</a> <a class="knop licht" href="{{ held.tweede_url }}">{{ held.tweede }}</a></p>
-  <p class="fotonoot">{% if taal == "nl" %}Hier komt later een foto van Quint{% else %}A photo of Quint will go here{% endif %}</p>
+  <p class="knoppen"><a class="knop" href="{{ afspraak }}">{% if taal == "nl" %}Afspraak maken{% else %}Book an appointment{% endif %}</a> <a class="knop licht" href="{{ held.tweede_url }}">{{ held.tweede }}</a></p>
+  </div>
 </div></section>
 {% else %}
 <section class="paginakop"><div class="binnen"><h1>{{ title }}</h1></div></section>
@@ -30,15 +33,16 @@
 <main class="binnen inhoud">
 {{ content | safe }}
 {% if prijzen_tonen %}
-<table class="prijzen">{% for p in prijzen %}<tr><td>{% if taal == "nl" %}{{ p.naam_nl }}{% else %}{{ p.naam_en }}{% endif %}</td><td>{{ p.duur }}</td>{% set bedrag = p.prijs_nl if taal == "nl" else p.prijs_en %}<td class="bedrag">{% if bedrag[0] == "[" %}<span class="todo">{{ bedrag }}</span>{% else %}{{ bedrag }}{% endif %}</td></tr>{% endfor %}</table>
-<p><a class="knop" href="{{ site.boeklink }}">{% if taal == "nl" %}Afspraak maken via Treatwell{% else %}Book via Treatwell{% endif %}</a></p>
+<table class="prijzen">{% for p in prijzen %}<tr><td>{% if taal == "nl" %}{{ p.naam_nl }}{% else %}{{ p.naam_en }}{% endif %}</td><td>{% if taal == "en" and p.duur_en %}{{ p.duur_en }}{% else %}{{ p.duur }}{% endif %}</td>{% set bedrag = p.prijs_nl if taal == "nl" else p.prijs_en %}<td class="bedrag">{% if bedrag[0] == "[" %}<span class="todo">{{ bedrag }}</span>{% else %}{{ bedrag }}{% endif %}</td></tr>{% endfor %}</table>
 {% endif %}
-{% if knop %}<p class="slotknop"><a class="knop" href="{{ site.boeklink }}">{{ knop }}</a></p>{% endif %}
+{% if knop %}<p class="slotknop"><a class="knop" href="{{ afspraak }}">{{ knop }}</a></p>{% endif %}
 </main>
 <footer class="voet"><div class="binnen">
   <p class="voetnaam">{{ site.naam }}</p>
-  <p><a href="tel:{{ site.telefoon_link }}">{{ site.telefoon }}</a> · <a href="mailto:{{ site.mail }}">{{ site.mail }}</a></p>
+  <p>{% if taal == "nl" %}Bellen of sms{% else %}Call or text{% endif %}: <span data-c="{{ site.telefoon_code }}" data-soort="tel">{% if taal == "nl" %}(nummer verschijnt hier){% else %}(number appears here){% endif %}</span> · {% if taal == "nl" %}Mail{% else %}Email{% endif %}: <span data-c="{{ site.mail_code }}" data-soort="mail">{% if taal == "nl" %}(mailadres verschijnt hier){% else %}(email address appears here){% endif %}</span></p>
+  <p class="klein">Amsterdam · {% if taal == "nl" %}Den Haag{% else %}The Hague{% endif %} · Uffelte (Drenthe) · KvK {{ site.kvk }}</p>
   <p class="klein">{% if taal == "nl" %}Medische massage vervangt geen behandeling door een arts of fysiotherapeut. Twijfel je, overleg dan eerst met je huisarts.{% else %}Medical massage does not replace treatment by a doctor or physiotherapist. If in doubt, please consult your GP first.{% endif %}</p>
 </div></footer>
+<script src="/js/contact.js"></script>
 </body>
 </html>
