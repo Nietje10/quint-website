@@ -2,7 +2,7 @@
 @font-face{font-family:"Lato";src:url("../fonts/lato-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Lato";src:url("../fonts/lato-700.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Lato";src:url("../fonts/lato-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
-:root{--mint:#d5e7e1;--mint-l:#eaf3f0;--zand:#f8f3ed;--goud:#b08a52;--goud-d:#7d5f30;--knop:#4a7b6e;--knop-d:#3a6458;--tekst:#2f3634;--grijs:#5f6764;--lijn:#e7e0d6}
+:root{--mint:#e6ead0;--mint-l:#f3f5e6;--zand:#f9f5ec;--groen:#7b880f;--groen-d:#5c660b;--goud:#b08a52;--goud-d:#7a5d24;--knop:#66710c;--knop-d:#535c09;--tekst:#33352c;--grijs:#5e6152;--lijn:#e6e2d4}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Lato",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--tekst);line-height:1.7;font-size:17.5px;background:#fff}
 .binnen{max-width:1000px;margin:0 auto;padding:0 22px}
@@ -20,19 +20,23 @@ h1,h2,h3,.merk .naam{font-family:"Raleway",sans-serif}
 .menu{display:flex;flex-wrap:wrap;gap:2px 6px;padding-bottom:12px}
 .menu a{white-space:nowrap;text-decoration:none;color:var(--tekst);font-family:"Raleway",sans-serif;font-weight:500;font-size:14px;letter-spacing:1.4px;text-transform:uppercase;padding:6px 8px;border-bottom:2px solid transparent}
 .menu a.actief,.menu a:hover{border-bottom-color:var(--goud);color:var(--goud-d)}
-.held{background:linear-gradient(160deg,var(--zand) 0%,#f1ebe2 45%,var(--mint) 100%);padding:78px 0 70px;text-align:center;position:relative;overflow:hidden}
+.held{background:linear-gradient(160deg,var(--zand) 0%,#f2f0dc 45%,#dfe4bd 100%);padding:64px 0 60px;position:relative;overflow:hidden}
 .held:before{content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.35)}
 .held .binnen{position:relative}
-.held h1{font-weight:300;font-size:clamp(32px,6vw,58px);line-height:1.12;letter-spacing:2px;text-transform:uppercase;margin:0 auto 18px;max-width:820px;color:var(--tekst)}
-.held p{font-size:19px;max-width:620px;margin:0 auto 26px;color:var(--grijs)}
-.held .fotonoot{position:absolute;left:0;right:0;bottom:-46px;font-size:12px;color:var(--grijs)}
+.heldrij{display:flex;align-items:center;gap:44px}
+.portret{width:230px;height:230px;border-radius:50%;object-fit:cover;flex:none;border:6px solid rgba(255,255,255,.75);box-shadow:0 6px 24px rgba(80,90,20,.15)}
+.heldtekst{text-align:left}
+.held h1{font-weight:300;font-size:clamp(32px,6vw,58px);line-height:1.12;letter-spacing:2px;text-transform:uppercase;margin:0 0 18px;max-width:820px;color:var(--groen-d)}
+.held p{font-size:19px;max-width:620px;margin:0 0 22px;color:var(--grijs)}
+.held .knop{margin:5px 12px 5px 0}
 .knop{display:inline-block;background:var(--knop);color:#fff;text-decoration:none;padding:13px 26px;border-radius:40px;font-weight:700;font-size:16px;letter-spacing:.4px;margin:5px 6px}
 .knop:hover{background:var(--knop-d)}
 .knop.licht{background:transparent;color:var(--knop-d);border:1.5px solid var(--knop)}
 .paginakop{background:var(--mint);padding:34px 0;text-align:center}
-.paginakop h1{margin:0;font-weight:300;font-size:clamp(26px,4.5vw,40px);letter-spacing:3px;text-transform:uppercase;line-height:1.2}
+.paginakop{background:linear-gradient(160deg,var(--zand),var(--mint))}
+.paginakop h1{color:var(--groen-d);margin:0;font-weight:300;font-size:clamp(26px,4.5vw,40px);letter-spacing:3px;text-transform:uppercase;line-height:1.2}
 .inhoud{padding-top:44px;padding-bottom:56px;max-width:820px}
-.inhoud h2{font-weight:400;font-size:24px;letter-spacing:2px;text-transform:uppercase;margin:46px 0 14px;color:var(--tekst)}
+.inhoud h2{font-weight:400;font-size:24px;letter-spacing:2px;text-transform:uppercase;margin:46px 0 14px;color:var(--groen-d)}
 .inhoud h2:after{content:"";display:block;width:46px;height:2px;background:var(--goud);margin-top:10px}
 .inhoud > p:first-child{font-size:19px}
 .blokken{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:10px 0 30px}
@@ -52,8 +56,16 @@ blockquote cite{display:block;margin-top:10px;font-style:normal;color:var(--grij
 .slotknop{margin-top:38px;text-align:center}
 .score{margin-top:20px;color:var(--grijs);text-align:center}
 .score .sterren{color:var(--goud)}
-.voet{background:var(--mint);color:var(--tekst);padding:40px 0 34px;font-size:15px;text-align:center}
+.voet{background:linear-gradient(160deg,var(--mint),#dfe4bd);color:var(--tekst);padding:40px 0 34px;font-size:15px;text-align:center}
 .voet a{color:var(--knop-d)}
 .voetnaam{font-family:"Raleway",sans-serif;letter-spacing:3px;text-transform:uppercase;font-size:17px;margin:0 0 8px}
 .klein{font-size:13px;color:var(--grijs);max-width:620px;margin:14px auto 0}
 @media(max-width:600px){body{font-size:16.5px}.held h1{font-size:31px;letter-spacing:1.5px}.held{padding:52px 0 58px}.merk svg{width:38px;height:38px}.merk .naam{font-size:19px;letter-spacing:2px}.menu a{font-size:13px;letter-spacing:1px;padding:5px 6px}}
+.beeld{margin:28px 0}
+.beeld img{display:block;width:100%;height:auto;border-radius:4px}
+.beeld.smal img{max-width:340px;margin:0 auto}
+.beeld figcaption{font-size:14px;color:var(--grijs);text-align:center;margin-top:8px}
+.bron{font-size:13px;color:var(--grijs)}
+.adressen{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:10px 0 26px}
+.adressen .blok p{margin:0 0 6px}
+@media(max-width:700px){.heldrij{flex-direction:column;gap:22px;text-align:center}.heldtekst{text-align:center}.held h1,.held p{margin-left:auto;margin-right:auto}.held .knop{margin:5px 6px}.portret{width:170px;height:170px}}
