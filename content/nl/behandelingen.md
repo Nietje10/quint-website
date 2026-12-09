@@ -2,7 +2,7 @@
 title: Behandelingen
 permalink: /nl/behandelingen/
 tegenhanger: /en/treatments/
-beschrijving: Medische massage, sportmassage en ontspanningsmassage in Den Haag.
+beschrijving: Medische massage, sportmassage en ontspanningsmassage in Amsterdam, Den Haag en Drenthe.
 knop: Afspraak maken
 ---
 ## Medische massage
@@ -23,14 +23,14 @@ Medische massage kan helpen bij onder meer:
 
 Elke behandeling sluit af met oefeningen voor thuis: zelfmassage, rekoefeningen of kleine aanpassingen in hoe je zit, staat of werkt. Zo werk je zelf mee aan het resultaat.
 
-Ik ben opgeleid in medische massage bij het Science of Massage Institute (SOMI) in de Verenigde Staten. <span class="todo">Quint: welk certificaat of niveau precies?</span>
+Ik ben Certified Medical Massage Practitioner (CMMP), opgeleid bij het Science of Massage Institute (SOMI) in de Verenigde Staten. <span class="todo">Quint: een foto van je certificaat kan hier</span>
 
 ## Sportmassage
 
-Voor sporters die blessures willen voorkomen of sneller willen herstellen na training of wedstrijd. Ook tapen is mogelijk.
+Voor sporters die sneller willen herstellen na training of wedstrijd, of blessures willen voorkomen. Ik heb 15 jaar ervaring in de topsport. Ook tapen is natuurlijk mogelijk.
 
 ## Ontspanningsmassage
 
-Een massage van het hele lichaam om tot rust te komen. Goed bij stress en als je lijf even niets anders hoeft.
+Een massage van het hele lichaam, gericht op het in balans brengen van je sympathische en parasympathische zenuwstelsel. Zo kom je tot rust en laat je spanning los. Goed bij stress en als je lijf even niets anders hoeft.
 
-<p class="let-op"><strong>Belangrijk:</strong> medische massage vervangt geen behandeling door een arts of fysiotherapeut. Heb je een ernstige of onduidelijke klacht, overleg dan eerst met je huisarts.</p>
+<p class="let-op"><strong>Belangrijk:</strong> medische massage vervangt geen behandeling door een arts of fysiotherapeut. Heb je een ernstige of onduidelijke klacht, overleg dan eerst met je huisarts. Daarna ben je van harte welkom voor een medische massage.</p>
