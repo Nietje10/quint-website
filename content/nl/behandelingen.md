@@ -23,7 +23,9 @@ Medische massage kan helpen bij onder meer:
 
 Elke behandeling sluit af met oefeningen voor thuis: zelfmassage, rekoefeningen of kleine aanpassingen in hoe je zit, staat of werkt. Zo werk je zelf mee aan het resultaat.
 
-Ik ben Certified Medical Massage Practitioner (CMMP), opgeleid bij het Science of Massage Institute (SOMI) in de Verenigde Staten. <span class="todo">Quint: een foto van je certificaat kan hier</span>
+Ik ben Certified Medical Massage Practitioner (CMMP), opgeleid bij het Science of Massage Institute (SOMI) in de Verenigde Staten.
+
+<figure class="beeld smal"><img src="/img/certificaat-cmmp.jpg" alt="Certificaat Certified Medical Massage Practitioner van The Science of Massage Institute USA, op naam van Quint Snel" width="1100" height="855" loading="lazy"><figcaption>Mijn certificaat Certified Medical Massage Practitioner</figcaption></figure>
 
 ## Sportmassage
 
