@@ -23,7 +23,9 @@ Medical massage can help with, among other things:
 
 Every treatment ends with exercises for at home: self-massage, stretches or small changes in how you sit, stand or work. That way you contribute to the result yourself.
 
-I am a Certified Medical Massage Practitioner (CMMP), trained at the Science of Massage Institute (SOMI) in the United States. <span class="todo">Quint: a photo of your certificate can go here</span>
+I am a Certified Medical Massage Practitioner (CMMP), trained at the Science of Massage Institute (SOMI) in the United States.
+
+<figure class="beeld smal"><img src="/img/certificaat-cmmp.jpg" alt="Certified Medical Massage Practitioner certificate from The Science of Massage Institute USA, issued to Quint Snel" width="1100" height="855" loading="lazy"><figcaption>My Certified Medical Massage Practitioner certificate</figcaption></figure>
 
 ## Sports massage
 
