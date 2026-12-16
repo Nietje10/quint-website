@@ -40,7 +40,7 @@
 <footer class="voet"><div class="binnen">
   <p class="voetnaam">{{ site.naam }}</p>
   <p>{% if taal == "nl" %}Bellen of sms{% else %}Call or text{% endif %}: <span data-c="{{ site.telefoon_code }}" data-soort="tel">{% if taal == "nl" %}(nummer verschijnt hier){% else %}(number appears here){% endif %}</span> · {% if taal == "nl" %}Mail{% else %}Email{% endif %}: <span data-c="{{ site.mail_code }}" data-soort="mail">{% if taal == "nl" %}(mailadres verschijnt hier){% else %}(email address appears here){% endif %}</span></p>
-  <p class="klein">Amsterdam · {% if taal == "nl" %}Den Haag{% else %}The Hague{% endif %} · Uffelte (Drenthe) · KvK {{ site.kvk }}</p>
+  <p class="klein">Amsterdam · {% if taal == "nl" %}Den Haag{% else %}The Hague{% endif %} · Drenthe · KvK {{ site.kvk }}</p>
   <p class="klein">{% if taal == "nl" %}Medische massage vervangt geen behandeling door een arts of fysiotherapeut. Twijfel je, overleg dan eerst met je huisarts.{% else %}Medical massage does not replace treatment by a doctor or physiotherapist. If in doubt, please consult your GP first.{% endif %}</p>
 </div></footer>
 <script src="/js/contact.js"></script>
