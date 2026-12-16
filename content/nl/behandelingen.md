@@ -9,6 +9,8 @@ knop: Afspraak maken
 
 Medische massage richt zich op een concrete klacht. Ik onderzoek eerst waar de spanning zit en hoe die samenhangt met je houding en je dagelijks leven. Daarna behandel ik gericht, met technieken als deep tissue, triggerpointbehandeling, myofasciale release en lymfedrainage.
 
+<figure class="beeld"><img src="/img/behandelkamer.jpg" alt="Quint masseert de schouders van een cliënte op de behandeltafel in zijn praktijk" width="1400" height="1007" loading="lazy"><figcaption>In de praktijk</figcaption></figure>
+
 Medische massage kan helpen bij onder meer:
 
 - [hoofdpijn en migraine](/nl/hoofdpijn/)
