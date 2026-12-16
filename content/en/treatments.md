@@ -9,6 +9,8 @@ knop: Book an appointment
 
 Medical massage focuses on a specific complaint. I first find out where the tension is and how it relates to your posture and daily life. Then I treat it in a targeted way, using techniques such as deep tissue, trigger point therapy, myofascial release and lymph drainage.
 
+<figure class="beeld"><img src="/img/behandelkamer.jpg" alt="Quint massaging the shoulders of a client on the treatment table in his practice" width="1400" height="1007" loading="lazy"><figcaption>In the practice</figcaption></figure>
+
 Medical massage can help with, among other things:
 
 - [headaches and migraine](/en/headaches/)
