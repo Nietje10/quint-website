@@ -5,7 +5,11 @@ tegenhanger: /en/micro-yoga/
 beschrijving: Micro-Yoga, personal training, workshops en yogales, met oefeningen en zelfmassage voor tijdens je dagelijks leven.
 knop: Kennismaking plannen
 ---
-Micro-Yoga is een verzamelnaam voor personal training, groepsworkshops en yogales. Het staat ook voor een manier van bewegen die ik zelf heb ontwikkeld. Daarvoor hoef je geen yogales te volgen of een uur vrij te maken. Je oefent tijdens wat je toch al doet: zitten, staan, lopen en liggen.
+Met Micro-Yoga doe je oefeningen die precies bij jou passen, zonder dat je er extra tijd aan hoeft te besteden. Bijvoorbeeld door de zwaartekracht te gebruiken bij ontspannende zelfmassage, rekken en houdingsoefeningen, tijdens wat je toch al doet: zitten, staan, lopen en liggen. Zo herstel en onderhoud je je lichaam, laat je spanning los en blijf je soepel tijdens je gewone dag.
+
+Ik heb Micro-Yoga zelf ontwikkeld, uit behoefte aan efficiëntie: in timing, in tijd, in comfort en in effect. Omdat je de oefeningen in je dag inpast, blijf je ze vanzelf doen. Zo wordt het een leefstijl.
+
+Micro-Yoga is er als personal training, groepsworkshop en yogales.
 
 ## Vijf pijlers
 

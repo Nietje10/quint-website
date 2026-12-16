@@ -6,9 +6,11 @@ beschrijving: Quint Snel, eerstegraads docent lichamelijke opvoeding (ALO), spor
 ---
 <figure class="beeld smal"><img src="/img/quint-portret.jpg" alt="Quint Snel" width="300" height="300"></figure>
 
-Ik ben Quint Snel. Al meer dan vijfentwintig jaar werk ik met lichamen: van topsporters tot kantoormedewerkers, van kinderen tot ouderen, en mensen met een beperking.
+Ik ben Quint Snel. Al meer dan vijfentwintig jaar werk ik met mensen: van topsporters tot kantoormedewerkers, van kinderen tot ouderen, en mensen met een beperking.
 
-Ik studeerde in 1998 af aan de ALO in Amsterdam (Hogeschool van Amsterdam) als eerstegraads docent lichamelijke opvoeding. Datzelfde jaar haalde ik mijn diploma sportmassage van het NGS (Nederlands Genootschap voor Sportmassage). Sinds 2017 ben ik SCAS-gecertificeerd sportzorgmasseur. Daarnaast ben ik Certified Medical Massage Practitioner (CMMP), opgeleid bij het Science of Massage Institute (SOMI) in de Verenigde Staten.
+Ik studeerde in 1998 af aan de ALO in Amsterdam (Hogeschool van Amsterdam) als eerstegraads docent lichamelijke opvoeding. Datzelfde jaar haalde ik mijn diploma sportmassage van het NGS (Nederlands Genootschap voor Sportmassage). Sinds 2017 ben ik SCAS-gecertificeerd sportzorgmasseur. Daarnaast ben ik sinds 2025 Certified Medical Massage Practitioner (CMMP), opgeleid door artsen en specialisten bij het Science of Massage Institute (SOMI) in de Verenigde Staten. Verder volgde ik onder meer cursussen triggerpointtherapie, myofasciale release, Russische sportmassage, stoelmassage, sportpsychologie, EHBO en EHBSO.
+
+Een belangrijke aanvulling is meer dan 25 jaar gemotiveerde studie van de relatie tussen lichaam en geest, door het beoefenen van Anapana-, Vipassana- en Metta-meditatie.
 
 Wat mijn werk anders maakt: ik behandel niet alleen, ik leer je het zelf te doen. Daaruit is Micro-Yoga ontstaan, een manier om spanning los te laten en soepel te blijven tijdens je gewone dag.
 

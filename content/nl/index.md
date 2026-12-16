@@ -4,7 +4,7 @@ permalink: /nl/
 tegenhanger: /en/
 beschrijving: Medische massage en Micro-Yoga in Amsterdam, Den Haag en Drenthe. Gespecialiseerd in hoofdpijn.
 held:
-  kop: Minder pijn, meer ruimte. En zelf leren hoe je dat vasthoudt.
+  kop: Minder pijn, meer ruimte. En leren hoe je dat zelf onderhoudt.
   tekst: Medische massage en Micro-Yoga in Amsterdam, Den Haag en Drenthe. Ik behandel je klacht en leer je eenvoudige oefeningen en zelfmassage die je in je gewone dag doet.
   tweede: Bekijk de behandelingen
   tweede_url: /nl/behandelingen/

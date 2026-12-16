@@ -7,7 +7,7 @@ knop: Afspraak maken
 ---
 ## Medische massage
 
-Medische massage richt zich op een concrete klacht. Ik onderzoek eerst waar de spanning zit en hoe die samenhangt met je houding en je dagelijks leven. Daarna behandel ik gericht, met technieken als deep tissue, triggerpointbehandeling, myofasciale release en lymfedrainage.
+Medische massage is massage als behandeling van een concrete klacht. Ik zoek de oorzaak in spieren, pezen, bindweefsel en zenuwen, en die zit vaak ergens anders dan waar je de pijn voelt. Ook kijk ik hoe de klacht samenhangt met je houding en je dagelijks leven. Daarna behandel ik gericht, met technieken als deep tissue, triggerpointtherapie, myofasciale release en lymfedrainage. Via de aanraking reageert ook je zenuwstelsel, zodat spanning en pijn kunnen afnemen.
 
 <figure class="beeld"><img src="/img/behandelkamer.jpg" alt="Quint masseert de schouders van een cliënte op de behandeltafel in zijn praktijk" width="1400" height="1007" loading="lazy"><figcaption>In de praktijk</figcaption></figure>
 
@@ -31,7 +31,7 @@ Ik ben Certified Medical Massage Practitioner (CMMP), opgeleid bij het Science o
 
 ## Sportmassage
 
-Voor sporters die sneller willen herstellen na training of wedstrijd, of blessures willen voorkomen. Ik heb 15 jaar ervaring in de topsport. Ook tapen is natuurlijk mogelijk.
+Voor sporters die sneller willen herstellen na training of wedstrijd en soepel willen blijven. Ik heb 15 jaar ervaring in de topsport. Ook tapen is natuurlijk mogelijk. Heb je een sportblessure? Dan is medische massage de behandeling.
 
 ## Ontspanningsmassage
 
