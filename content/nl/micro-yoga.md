@@ -23,7 +23,7 @@ Micro-Yoga is een verzamelnaam voor personal training, groepsworkshops en yogale
 
 - **Kennismaking (3 sessies).** We kijken waar je spanning zit en je leert je eerste oefeningen. Je krijgt een persoonlijk oefenschema mee.
 - **Traject (10 sessies).** Een persoonlijk programma om je houding, kracht en soepelheid stap voor stap te verbeteren.
-- **Workshop zelfmassage (groep, 1 à 2 uur).** Samen leren hoe je jezelf masseert met eenvoudige hulpmiddelen. Ook leuk voor een team of een groep vrienden.
+- **Workshop zelfmassage (groep, 1 à 2 uur).** Samen leren hoe je jezelf masseert met eenvoudige hulpmiddelen. Ook leuk voor een groep vrienden. Voor teams en bedrijven: zie [Voor bedrijven](/nl/bedrijven/).
 - **Yogales**, privé of in een kleine groep.
 
 <blockquote>"Een eenvoudige tip met een tennisbal leerde me mijn rugpijn zelf aan te pakken."<cite>Francis · micro-yoga.com, ingekort en vertaald uit het Engels</cite></blockquote>
