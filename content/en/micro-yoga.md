@@ -23,7 +23,7 @@ Micro-Yoga is an umbrella name for personal training, group workshops and yoga c
 
 - **Introduction (3 sessions).** We find where your tension is and you learn your first exercises. You take home a personal exercise plan.
 - **Programme (10 sessions).** A personal programme to improve your posture, strength and flexibility step by step.
-- **Self-massage workshop (group, 1 to 2 hours).** Learn together how to massage yourself with simple tools. Also great for a team or a group of friends.
+- **Self-massage workshop (group, 1 to 2 hours).** Learn together how to massage yourself with simple tools. Also great for a group of friends. For teams and companies: see [For companies](/en/companies/).
 - **Yoga classes**, private or in a small group.
 
 <blockquote>"Recently Quint showed me a bunch of exercises I could do with my hernia. Now I do not have to join a yoga class anymore, Micro Yoga fits me so much better."<cite>Anne · micro-yoga.com</cite></blockquote>
