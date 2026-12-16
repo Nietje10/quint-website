@@ -7,7 +7,7 @@ knop: Book an appointment
 ---
 ## Medical massage
 
-Medical massage focuses on a specific complaint. I first find out where the tension is and how it relates to your posture and daily life. Then I treat it in a targeted way, using techniques such as deep tissue, trigger point therapy, myofascial release and lymph drainage.
+Medical massage is massage as a treatment for a specific complaint. I look for the cause in muscles, tendons, connective tissue and nerves, which is often somewhere other than where you feel the pain. I also look at how the complaint relates to your posture and daily life. Then I treat it in a targeted way, using techniques such as deep tissue, trigger point therapy, myofascial release and lymph drainage. Your nervous system responds to the touch as well, so tension and pain can ease.
 
 <figure class="beeld"><img src="/img/behandelkamer.jpg" alt="Quint massaging the shoulders of a client on the treatment table in his practice" width="1400" height="1007" loading="lazy"><figcaption>In the practice</figcaption></figure>
 
@@ -31,7 +31,7 @@ I am a Certified Medical Massage Practitioner (CMMP), trained at the Science of 
 
 ## Sports massage
 
-For athletes who want to recover faster after training or competition, or prevent injuries. I have 15 years of experience in top-level sport. Taping is of course also available.
+For athletes who want to recover faster after training or competition and stay supple. I have 15 years of experience in top-level sport. Taping is of course also available. Do you have a sports injury? Then medical massage is the treatment.
 
 ## Relaxation massage
 

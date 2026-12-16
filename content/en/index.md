@@ -4,7 +4,7 @@ permalink: /en/
 tegenhanger: /nl/
 beschrijving: Medical massage and Micro-Yoga in Amsterdam, The Hague and Drenthe. Specialised in headaches.
 held:
-  kop: Less pain, more space. And learn how to keep it that way.
+  kop: Less pain, more space. And learn how to maintain it yourself.
   tekst: Medical massage and Micro-Yoga in Amsterdam, The Hague and Drenthe. I treat your complaint and teach you simple exercises and self-massage that fit into your everyday life.
   tweede: See treatments
   tweede_url: /en/treatments/

@@ -5,7 +5,11 @@ tegenhanger: /nl/micro-yoga/
 beschrijving: Micro-Yoga, personal training, workshops and yoga classes, with exercises and self-massage for during your daily life.
 knop: Plan an introduction
 ---
-Micro-Yoga is an umbrella name for personal training, group workshops and yoga classes. It also stands for a way of moving that I developed myself. You do not need to join a yoga class or set aside an hour for it. You practise during what you are already doing: sitting, standing, walking and lying down.
+With Micro-Yoga you do exercises that suit you exactly, without spending extra time on them. For example by using gravity for relaxing self-massage, stretching and posture exercises during what you are already doing: sitting, standing, walking and lying down. That way you restore and maintain your body, release tension and stay supple during your everyday life.
+
+I developed Micro-Yoga myself, out of a need for efficiency: in timing, in time, in comfort and in effect. Because the exercises fit into your day, you keep doing them naturally. It becomes a way of life.
+
+Micro-Yoga is available as personal training, group workshops and yoga classes.
 
 ## Five pillars
 
