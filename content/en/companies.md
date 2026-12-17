@@ -7,6 +7,8 @@ knop: Request a quote
 ---
 A lot of work is done sitting behind a screen, or standing and lifting. Necks, shoulders and backs pay the price. I come to your company with chair massage and short workshops in which your team learns how to release tension themselves. Right at work, with the chair and desk that are already there.
 
+<figure class="beeld"><img src="/img/bureau-zelfmassage.jpg" alt="Quint at a desk with a laptop, massaging his jaw and neck with one hand" width="1400" height="1050" loading="lazy"><figcaption>Self-massage at the computer</figcaption></figure>
+
 ## Chair massage at work
 
 - **On a special massage chair**, fully clothed. No treatment room needed, a quiet corner is enough.
@@ -35,9 +37,19 @@ Or a **part of the body** that many people struggle with:
 
 Everyone gets the exercises on paper, so they can keep going after the workshop.
 
+## Yoga at work
+
+A regular yoga class for your team, at the office or another place that suits you. Calm and easy to follow, also for people who have never done yoga.
+
 ## Rates and quote
 
-Every request is different, so I make a quote to measure. <span class="todo">Quint: do you want to mention an indicative price here?</span>
+<div class="blokken">
+<div class="blok"><h3>Chair massage</h3><p>€60 per hour, excl. VAT. Minimum 2 hours. Travel costs apply outside Amsterdam.</p></div>
+<div class="blok"><h3>Workshop</h3><p>€50 per person for 1 hour, €80 per person for 2 hours.</p></div>
+<div class="blok"><h3>Yoga class</h3><p>€200 per class.</p></div>
+</div>
+
+For an event or a recurring arrangement I am happy to make a quote to measure.
 
 Send an email saying what kind of company it is, how many people and what you have in mind, and I will get in touch.
 
