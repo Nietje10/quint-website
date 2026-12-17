@@ -7,6 +7,8 @@ knop: Offerte aanvragen
 ---
 Veel werk gebeurt zittend, achter een scherm of juist staand en tillend. Daar krijgen nek, schouders en rug het zwaar van. Ik kom naar je bedrijf met stoelmassage en met korte workshops waarin je team leert hoe ze zelf spanning kwijtraken. Op de werkvloer, met de stoel en het bureau die er al staan.
 
+<figure class="beeld"><img src="/img/bureau-zelfmassage.jpg" alt="Quint aan een bureau met een laptop, hij masseert met één hand zijn kaak en nek" width="1400" height="1050" loading="lazy"><figcaption>Zelfmassage achter de computer</figcaption></figure>
+
 ## Stoelmassage op de werkplek
 
 - **Op een speciale massagestoel**, over de kleding heen. Er is geen behandelkamer nodig, een rustige hoek is genoeg.
@@ -35,9 +37,21 @@ Of voor een **lichaamsdeel** waar veel mensen last van hebben:
 
 Iedereen krijgt de oefeningen op papier mee, zodat ze er ook na de workshop mee verder kunnen.
 
+## Yogales op het werk
+
+Een vaste yogales voor je team, op kantoor of op een andere plek die bij jullie past. Rustig en goed te volgen, ook voor wie nog nooit yoga heeft gedaan.
+
 ## Tarief en offerte
 
-Elke vraag is anders, daarom maak ik een offerte op maat. <span class="todo">Quint: noem je hier een richtprijs? Op de oude flyer stond €60 per uur excl. btw, minimaal 2 uur, plus reiskosten buiten Amsterdam. Klopt dat nog?</span>
+<div class="blokken">
+<div class="blok"><h3>Stoelmassage</h3><p>€60 per uur, excl. btw. Minimaal 2 uur. Buiten Amsterdam komen er reiskosten bij.</p></div>
+<div class="blok"><h3>Workshop</h3><p>€50 per persoon voor 1 uur, €80 per persoon voor 2 uur.</p></div>
+<div class="blok"><h3>Yogales</h3><p>€200 per les.</p></div>
+</div>
+
+<span class="todo">Quint: zijn de prijzen van de workshop en de yogales ook excl. btw? En reiskosten buiten Amsterdam ook daarvoor?</span>
+
+Voor een event of een terugkerende afspraak maak ik graag een offerte op maat.
 
 Stuur een mail met wat voor bedrijf het is, hoeveel mensen er zijn en wat je in gedachten hebt. Dan neem ik contact met je op.
 
