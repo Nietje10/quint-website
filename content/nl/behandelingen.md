@@ -7,7 +7,18 @@ knop: Afspraak maken
 ---
 ## Medische massage
 
-Medische massage is massage als behandeling van een concrete klacht. Ik zoek de oorzaak in spieren, pezen, bindweefsel en zenuwen, en die zit vaak ergens anders dan waar je de pijn voelt. Ook kijk ik hoe de klacht samenhangt met je houding en je dagelijks leven. Daarna behandel ik gericht, met technieken als deep tissue, triggerpointtherapie, myofasciale release en lymfedrainage. Via de aanraking reageert ook je zenuwstelsel, zodat spanning en pijn kunnen afnemen.
+Medische massage is massage als behandeling van een concrete klacht. Ik zoek naar lichaamsaanwijzingen die op oorzaken duiden, in spieren, pezen, bindweefsel, zenuwen en botvlies. Die liggen vaak ergens anders dan waar je de pijn voelt. Ook kijk ik hoe de klacht samenhangt met je houding en je dagelijks leven. Daarna behandel ik gericht, met onder meer triggerpointtherapie, bindweefselmassage en andere technieken. Via aanraking communiceren we rustgevende impulsen in pijn- en oorzaakgebieden naar je zenuwstelsel en hersenen, zodat spanning en pijn kunnen afnemen.
+
+Technieken die ik binnen medische massage gebruik:
+
+- segmentale reflexmassage
+- bindweefselmassage
+- periostmassage (massage van het botvlies)
+- stretchmassage
+- lymfedrainage
+- vibratiemassage
+- spierenergietechnieken (muscle energy techniques)
+- structurele integratie
 
 <figure class="beeld"><img src="/img/behandelkamer.jpg" alt="Quint masseert de schouders van een cliënte op de behandeltafel in zijn praktijk" width="1400" height="1007" loading="lazy"><figcaption>In de praktijk</figcaption></figure>
 
@@ -19,8 +30,10 @@ Medische massage kan helpen bij onder meer:
 - tennis- en golferselleboog
 - RSI en carpaletunnelsyndroom
 - frozen shoulder
+- artrose
 - kaakklachten en tandenknarsen
 - hielspoor en fasciitis plantaris
+- verstuikingen en verrekkingen
 - herstel na een operatie en littekens
 
 Elke behandeling sluit af met oefeningen voor thuis: zelfmassage, rekoefeningen of kleine aanpassingen in hoe je zit, staat of werkt. Zo werk je zelf mee aan het resultaat.
