@@ -45,8 +45,8 @@ A regular yoga class for your team, at the office or another place that suits yo
 
 <div class="blokken">
 <div class="blok"><h3>Chair massage</h3><p>€60 per hour, excl. VAT. Minimum 2 hours. Travel costs apply outside Amsterdam.</p></div>
-<div class="blok"><h3>Workshop</h3><p>€50 per person for 1 hour, €80 per person for 2 hours, excl. VAT.</p></div>
-<div class="blok"><h3>Yoga class</h3><p>€200 per class, excl. VAT.</p></div>
+<div class="blok"><h3>Workshop</h3><p>€50 per person for 1 hour, €80 per person for 2 hours, excl. VAT. Travel costs apply outside Amsterdam.</p></div>
+<div class="blok"><h3>Yoga class</h3><p>€200 per class, excl. VAT. Travel costs apply outside Amsterdam.</p></div>
 </div>
 
 For an event or a recurring arrangement I am happy to make a quote to measure.
