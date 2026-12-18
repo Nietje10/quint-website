@@ -45,8 +45,8 @@ Een vaste yogales voor je team, op kantoor of op een andere plek die bij jullie 
 
 <div class="blokken">
 <div class="blok"><h3>Stoelmassage</h3><p>€60 per uur, excl. btw. Minimaal 2 uur. Buiten Amsterdam komen er reiskosten bij.</p></div>
-<div class="blok"><h3>Workshop</h3><p>€50 per persoon voor 1 uur, €80 per persoon voor 2 uur, excl. btw.</p></div>
-<div class="blok"><h3>Yogales</h3><p>€200 per les, excl. btw.</p></div>
+<div class="blok"><h3>Workshop</h3><p>€50 per persoon voor 1 uur, €80 per persoon voor 2 uur, excl. btw. Buiten Amsterdam komen er reiskosten bij.</p></div>
+<div class="blok"><h3>Yogales</h3><p>€200 per les, excl. btw. Buiten Amsterdam komen er reiskosten bij.</p></div>
 </div>
 
 Voor een event of een terugkerende afspraak maak ik graag een offerte op maat.
