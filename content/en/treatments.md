@@ -7,7 +7,18 @@ knop: Book an appointment
 ---
 ## Medical massage
 
-Medical massage is massage as a treatment for a specific complaint. I look for the cause in muscles, tendons, connective tissue and nerves, which is often somewhere other than where you feel the pain. I also look at how the complaint relates to your posture and daily life. Then I treat it in a targeted way, using techniques such as deep tissue, trigger point therapy, myofascial release and lymph drainage. Your nervous system responds to the touch as well, so tension and pain can ease.
+Medical massage is massage as a treatment for a specific complaint. I look for cues in your body that point to the causes, in muscles, tendons, connective tissue, nerves and periosteum. These are often somewhere other than where you feel the pain. I also look at how the complaint relates to your posture and daily life. Then I treat it in a targeted way, with trigger point therapy, connective tissue massage and other techniques. Through touch, we send calming impulses from the areas of pain and cause to your nervous system and brain, so tension and pain can ease.
+
+Techniques I use within medical massage:
+
+- segment-reflex massage
+- connective tissue massage
+- periosteal massage
+- stretching massage
+- lymph drainage massage
+- vibration massage
+- muscle energy techniques
+- structural integration
 
 <figure class="beeld"><img src="/img/behandelkamer.jpg" alt="Quint massaging the shoulders of a client on the treatment table in his practice" width="1400" height="1007" loading="lazy"><figcaption>In the practice</figcaption></figure>
 
@@ -19,8 +30,10 @@ Medical massage can help with, among other things:
 - tennis and golfer's elbow
 - RSI and carpal tunnel syndrome
 - frozen shoulder
+- osteoarthritis
 - jaw problems and teeth grinding
 - heel spur and plantar fasciitis
+- sprains and strains
 - recovery after surgery and scar tissue
 
 Every treatment ends with exercises for at home: self-massage, stretches or small changes in how you sit, stand or work. That way you contribute to the result yourself.
