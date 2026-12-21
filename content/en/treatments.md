@@ -36,6 +36,8 @@ Medical massage can help with, among other things:
 - sprains and strains
 - recovery after surgery and scar tissue
 
+See also the [extensive list of conditions](/en/conditions/) that medical massage can help with.
+
 Every treatment ends with exercises for at home: self-massage, stretches or small changes in how you sit, stand or work. That way you contribute to the result yourself.
 
 I am a Certified Medical Massage Practitioner (CMMP), trained at the Science of Massage Institute (SOMI) in the United States.

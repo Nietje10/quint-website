@@ -8,7 +8,7 @@ beschrijving: Quint Snel, qualified PE teacher (ALO), NGS sports massage, SCAS-c
 
 I am Quint Snel. For more than twenty-five years I have worked with people: from professional athletes to office workers, from children to older people, and people with disabilities.
 
-In 1998 I graduated from the Academy of Physical Education (ALO) in Amsterdam as a fully qualified physical education teacher. That same year I earned my sports massage diploma from the NGS (Dutch Society for Sports Massage). Since 2017 I have been a SCAS-certified sports care massage therapist. Since 2025 I have also been a Certified Medical Massage Practitioner (CMMP), trained by doctors and specialists at the Science of Massage Institute (SOMI) in the United States. I have also taken courses in trigger point therapy, myofascial release, Russian sports massage, chair massage, sports psychology, foot care (voetconsulent) and first aid (including sports first aid).
+In 1998 I graduated from the Academy of Physical Education (ALO) in Amsterdam as a fully qualified physical education teacher. That same year I earned my sports massage diploma from the NGS (Dutch Society for Sports Massage). Since 2017 I have been a SCAS-certified sports care massage therapist. Since 2025 I have also been a Certified Medical Massage Practitioner (CMMP), trained by doctors at the Science of Massage Institute (SOMI) in the United States. I have also taken courses in trigger point therapy, myofascial release, Russian sports massage, chair massage, sports psychology, foot care (voetconsulent) and first aid (including sports first aid).
 
 An important addition is more than 25 years of dedicated study of the relationship between body and mind, through the practice of Anapana, Vipassana and Metta meditation.
 
