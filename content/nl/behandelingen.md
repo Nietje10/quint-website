@@ -36,6 +36,8 @@ Medische massage kan helpen bij onder meer:
 - verstuikingen en verrekkingen
 - herstel na een operatie en littekens
 
+Bekijk ook de [uitgebreide lijst van klachten](/nl/klachten/) waarbij medische massage kan helpen.
+
 Elke behandeling sluit af met oefeningen voor thuis: zelfmassage, rekoefeningen of kleine aanpassingen in hoe je zit, staat of werkt. Zo werk je zelf mee aan het resultaat.
 
 Ik ben Certified Medical Massage Practitioner (CMMP), opgeleid bij het Science of Massage Institute (SOMI) in de Verenigde Staten.

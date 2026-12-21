@@ -8,7 +8,7 @@ beschrijving: Quint Snel, eerstegraads docent lichamelijke opvoeding (ALO), spor
 
 Ik ben Quint Snel. Al meer dan vijfentwintig jaar werk ik met mensen: van topsporters tot kantoormedewerkers, van kinderen tot ouderen, en mensen met een beperking.
 
-Ik studeerde in 1998 af aan de ALO in Amsterdam (Hogeschool van Amsterdam) als eerstegraads docent lichamelijke opvoeding. Datzelfde jaar haalde ik mijn diploma sportmassage van het NGS (Nederlands Genootschap voor Sportmassage). Sinds 2017 ben ik SCAS-gecertificeerd sportzorgmasseur. Daarnaast ben ik sinds 2025 Certified Medical Massage Practitioner (CMMP), opgeleid door artsen en specialisten bij het Science of Massage Institute (SOMI) in de Verenigde Staten. Verder volgde ik onder meer cursussen triggerpointtherapie, myofasciale release, Russische sportmassage, stoelmassage, sportpsychologie, voetconsulent, EHBO en EHBSO.
+Ik studeerde in 1998 af aan de ALO in Amsterdam (Hogeschool van Amsterdam) als eerstegraads docent lichamelijke opvoeding. Datzelfde jaar haalde ik mijn diploma sportmassage van het NGS (Nederlands Genootschap voor Sportmassage). Sinds 2017 ben ik SCAS-gecertificeerd sportzorgmasseur. Daarnaast ben ik sinds 2025 Certified Medical Massage Practitioner (CMMP), opgeleid door artsen bij het Science of Massage Institute (SOMI) in de Verenigde Staten. Verder volgde ik onder meer cursussen triggerpointtherapie, myofasciale release, Russische sportmassage, stoelmassage, sportpsychologie, voetconsulent, EHBO en EHBSO.
 
 Een belangrijke aanvulling is meer dan 25 jaar gemotiveerde studie van de relatie tussen lichaam en geest, door het beoefenen van Anapana-, Vipassana- en Metta-meditatie.
 
