@@ -7,7 +7,7 @@ knop: Book an appointment
 ---
 ## Medical massage
 
-Medical massage is massage as a treatment for a specific complaint. I look for cues in your body that point to the causes, in muscles, tendons, connective tissue, nerves and periosteum. These are often somewhere other than where you feel the pain. I also look at how the complaint relates to your posture and daily life. Then I treat it in a targeted way, with trigger point therapy, connective tissue massage and other techniques. Through touch, we send calming impulses from the areas of pain and cause to your nervous system and brain, so tension and pain can ease.
+Medical massage is massage as a treatment for a specific complaint. I look for cues in your body that point to the causes, in skin, muscles, tendons, connective tissue, nerves and periosteum. These are often somewhere other than where you feel the pain. I also look at how the complaint relates to your posture and daily life. Then I treat it in a targeted way, with many kinds of massage techniques (listed below). Through touch, we send calming impulses from the areas of pain and cause to your nervous system and brain, so tension and pain can ease.
 
 Techniques I use within medical massage:
 
@@ -46,10 +46,10 @@ I am a Certified Medical Massage Practitioner (CMMP), trained at the Science of 
 
 ## Sports massage
 
-For athletes who want to recover faster after training or competition and stay supple. I have 15 years of experience in top-level sport. Taping is of course also available. Do you have a sports injury? Then medical massage is the treatment.
+For athletes who want to recover faster and optimise their performance. I have 15 years of experience in top-level sport. Taping is of course also available. Do you have a sports injury? Then medical massage is the treatment.
 
 ## Relaxation massage
 
-A full-body massage aimed at balancing your sympathetic and parasympathetic nervous system. So you can unwind and let go of tension. Good for stress, and for when your body needs a break.
+A full-body massage aimed at balancing your sympathetic and parasympathetic nervous system. That balance plays an important role in your health. So you can unwind and let go of tension. Good for stress, and for when your body needs a break.
 
 <p class="let-op"><strong>Important:</strong> medical massage does not replace treatment by a doctor or physiotherapist. If you have a serious or unclear complaint, please consult your GP first. After that you are very welcome for a medical massage.</p>

@@ -23,7 +23,7 @@ Medical massage can help, completely or partially, with the conditions below. Th
 **Radiating pain with wear of the thoracic vertebrae (thoracic spondylosis)**
 
 - thoracalgia (pain in the thoracic spine)
-- false cardialgia syndrome (chest pain that resembles heart trouble but comes from the back)
+- false cardialgia syndrome (chest pain that resembles heart trouble but comes from the back; after a doctor has ruled out the heart)
 
 **Radiating pain with wear of the lumbar vertebrae (lumbosacral spondylosis)**
 

@@ -15,11 +15,13 @@ Micro-Yoga is available as personal training, group workshops and yoga classes.
 
 <div class="blokken">
 <div class="blok"><h3>Stretching</h3><p>Giving muscles the space to lengthen, and your joints room to move.</p></div>
-<div class="blok"><h3>Self-massage with gravity</h3><p>Using your own weight and simple tools, such as a tennis ball or golf ball, you release tension yourself.</p></div>
-<div class="blok"><h3>Daily life</h3><p>Your daily routine becomes your practice: at your computer, on the couch or in the kitchen.</p></div>
+<div class="blok"><h3>Self-massage with gravity</h3><p>Using your own weight and simple tools, such as a tennis ball or golf ball, or something you already have, you release tension yourself.</p></div>
+<div class="blok"><h3>Daily life</h3><p>Your daily routine becomes your practice: at your computer, on the couch or in the kitchen. That way it becomes a lasting way of life.</p></div>
 <div class="blok"><h3>Posture correction</h3><p>Positioning your body efficiently while sitting, standing, walking and lying down.</p></div>
 <div class="blok"><h3>Strength and coordination</h3><p>When needed: first stretch, then strength. Only training the muscles that need it, and letting your body parts work together smoothly.</p></div>
 </div>
+
+<figure class="beeld"><img src="/img/micro-yoga-mat.jpg" alt="Quint on the orange yoga mat, lying with hips raised and arms stretched upwards" width="1200" height="652"><figcaption>An exercise on the mat</figcaption></figure>
 
 <figure class="beeld smal"><img src="/img/zelfmassage-it-band.jpg" alt="Self-massage of the outer thigh (IT band) on the yoga mat with a small roll" width="300" height="296"><figcaption>Self-massage of the IT band on the yoga mat</figcaption></figure>
 
