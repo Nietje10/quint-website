@@ -7,7 +7,7 @@ knop: Afspraak maken
 ---
 ## Medische massage
 
-Medische massage is massage als behandeling van een concrete klacht. Ik zoek naar lichaamsaanwijzingen die op oorzaken duiden, in spieren, pezen, bindweefsel, zenuwen en botvlies. Die liggen vaak ergens anders dan waar je de pijn voelt. Ook kijk ik hoe de klacht samenhangt met je houding en je dagelijks leven. Daarna behandel ik gericht, met onder meer triggerpointtherapie, bindweefselmassage en andere technieken. Via aanraking communiceren we rustgevende impulsen in pijn- en oorzaakgebieden naar je zenuwstelsel en hersenen, zodat spanning en pijn kunnen afnemen.
+Medische massage is massage als behandeling van een concrete klacht. Ik zoek naar lichaamsaanwijzingen die op oorzaken duiden, in huid, spieren, pezen, bindweefsel, zenuwen en botvlies. Die liggen vaak ergens anders dan waar je de pijn voelt. Ook kijk ik hoe de klacht samenhangt met je houding en je dagelijks leven. Daarna behandel ik gericht, met allerlei soorten massagetechnieken (hieronder benoemd). Via aanraking communiceren we rustgevende impulsen in pijn- en oorzaakgebieden naar je zenuwstelsel en hersenen, zodat spanning en pijn kunnen afnemen.
 
 Technieken die ik binnen medische massage gebruik:
 
@@ -46,10 +46,10 @@ Ik ben Certified Medical Massage Practitioner (CMMP), opgeleid bij het Science o
 
 ## Sportmassage
 
-Voor sporters die sneller willen herstellen na training of wedstrijd en soepel willen blijven. Ik heb 15 jaar ervaring in de topsport. Ook tapen is natuurlijk mogelijk. Heb je een sportblessure? Dan is medische massage de behandeling.
+Voor sporters die sneller willen herstellen en hun prestatieniveau willen optimaliseren. Ik heb 15 jaar ervaring in de topsport. Ook tapen is natuurlijk mogelijk. Heb je een sportblessure? Dan is medische massage de behandeling.
 
 ## Ontspanningsmassage
 
-Een massage van het hele lichaam, gericht op het in balans brengen van je sympathische en parasympathische zenuwstelsel. Zo kom je tot rust en laat je spanning los. Goed bij stress en als je lijf even niets anders hoeft.
+Een massage van het hele lichaam, gericht op het in balans brengen van je sympathische en parasympathische zenuwstelsel. Dat evenwicht speelt een belangrijke rol in je gezondheid. Zo kom je tot rust en laat je spanning los. Goed bij stress en als je lijf even niets anders hoeft.
 
 <p class="let-op"><strong>Belangrijk:</strong> medische massage vervangt geen behandeling door een arts of fysiotherapeut. Heb je een ernstige of onduidelijke klacht, overleg dan eerst met je huisarts. Daarna ben je van harte welkom voor een medische massage.</p>

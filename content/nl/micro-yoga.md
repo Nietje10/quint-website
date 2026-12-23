@@ -15,11 +15,13 @@ Micro-Yoga is er als personal training, groepsworkshop en yogales.
 
 <div class="blokken">
 <div class="blok"><h3>Rekken</h3><p>Spieren de ruimte geven om langer te worden, en je gewrichten om te bewegen.</p></div>
-<div class="blok"><h3>Zelfmassage met zwaartekracht</h3><p>Met je eigen gewicht en eenvoudige hulpmiddelen, zoals een tennisbal of golfbal, laat je zelf spanning los.</p></div>
-<div class="blok"><h3>Het dagelijks leven</h3><p>Je dagelijkse routine wordt je oefening: achter de computer, op de bank of in de keuken.</p></div>
+<div class="blok"><h3>Zelfmassage met zwaartekracht</h3><p>Met je eigen gewicht en eenvoudige hulpmiddelen, zoals een tennisbal of golfbal, of iets anders dat je al hebt, laat je zelf spanning los.</p></div>
+<div class="blok"><h3>Het dagelijks leven</h3><p>Je dagelijkse routine wordt je oefening: achter de computer, op de bank of in de keuken. Zo wordt het een duurzame manier van leven.</p></div>
 <div class="blok"><h3>Houdingscorrectie</h3><p>Je lichaam efficiënt neerzetten tijdens zitten, staan, lopen en liggen.</p></div>
 <div class="blok"><h3>Kracht en coördinatie</h3><p>Wanneer nodig: eerst rekken, dan kracht. Alleen de spieren trainen die het nodig hebben, en je lichaamsdelen soepel laten samenwerken.</p></div>
 </div>
+
+<figure class="beeld"><img src="/img/micro-yoga-mat.jpg" alt="Quint op de oranje yogamat, liggend met de heupen omhoog en de armen gestrekt omhoog" width="1200" height="652"><figcaption>Een oefening op de mat</figcaption></figure>
 
 <figure class="beeld smal"><img src="/img/zelfmassage-it-band.jpg" alt="Zelfmassage van de zijkant van het bovenbeen (IT-band) op de yogamat met een rolletje" width="300" height="296"><figcaption>Zelfmassage van de IT-band op de yogamat</figcaption></figure>
 

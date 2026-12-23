@@ -23,7 +23,7 @@ Medische massage kan geheel of gedeeltelijk helpen bij de klachten hieronder. De
 **Uitstralende pijn bij slijtage van de borstwervels (thoracale spondylose)**
 
 - thoracalgie (pijn in de borstwervelkolom)
-- vals cardialgiesyndroom (pijn op de borst die op hartklachten lijkt, maar uit de rug komt)
+- vals cardialgiesyndroom (pijn op de borst die op hartklachten lijkt, maar uit de rug komt; nadat een arts het hart heeft uitgesloten)
 
 **Uitstralende pijn bij slijtage van de lendenwervels (lumbosacrale spondylose)**
 

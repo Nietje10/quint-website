@@ -17,7 +17,7 @@ held:
 
 ## Waarom bij Quint
 
-Na de behandeling ga je naar huis met oefeningen die bij jou passen. Daar heb je geen extra tijd voor nodig: je doet ze tijdens wat je toch al doet. Zo houd je het resultaat vast en kun je spanning ook zelf weer loslaten. Het doel is dat je niet van mij afhankelijk wordt.
+De behandelmethode is uniek, goed onderbouwd en comfortabel om te ondergaan. Na de behandeling ga je naar huis met oefeningen die bij jou passen. Daar heb je geen extra tijd voor nodig: je doet ze tijdens wat je toch al doet. Zo onderhoud je het resultaat en kun je spanning ook zelf weer loslaten. Het doel is dat je niet van mij afhankelijk wordt.
 
 <figure class="beeld"><img src="/img/micro-yoga-rekken.jpg" alt="Micro-Yoga: rekoefening op de yogamat met een rolletje onder het bekken" width="1105" height="427"><figcaption>Rekken met een eenvoudig hulpmiddel</figcaption></figure>
 
