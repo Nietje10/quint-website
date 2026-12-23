@@ -18,6 +18,6 @@ Je vindt me op drie plekken:
 
 - **Amsterdam**, Westlandgracht: maandag, dinsdag en woensdag
 - **Den Haag**, Vogelwijk: vaak wekelijks, en in elk geval elke eerste zondag van de maand
-- **Uffelte (Drenthe)**: vaak in het weekend
+- **Uffelte (Drenthe)**: vaak op vrijdag, zaterdag en zondag
 
 De adressen staan op de [contactpagina](/nl/contact/).
