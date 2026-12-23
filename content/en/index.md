@@ -17,7 +17,7 @@ held:
 
 ## Why Quint
 
-The treatment method is unique, well founded and comfortable to undergo. After your treatment you go home with exercises that suit you. They take no extra time: you do them during what you are already doing. That way you keep the results and can release tension yourself. The goal is that you do not become dependent on me.
+The treatment method is unique, well founded and comfortable to undergo. After your treatment you go home with exercises that suit you. They take no extra time: you do them during what you are already doing, so that you can maintain the results yourself and release tension yourself too. The goal is that you do not become dependent on me.
 
 <figure class="beeld"><img src="/img/micro-yoga-rekken.jpg" alt="Micro-Yoga: a stretch on the yoga mat with a small roll under the pelvis" width="1105" height="427"><figcaption>Stretching with a simple tool</figcaption></figure>
 
