@@ -18,6 +18,6 @@ You can find me in three places:
 
 - **Amsterdam**, Westlandgracht: Monday, Tuesday and Wednesday
 - **The Hague**, Vogelwijk: often weekly, and in any case every first Sunday of the month
-- **Uffelte (Drenthe)**: often at weekends
+- **Uffelte (Drenthe)**: often on Friday, Saturday and Sunday
 
 The addresses are on the [contact page](/en/contact/).

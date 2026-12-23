@@ -13,8 +13,8 @@ You book directly with me. Send a text message or an email with your name, what 
 
 <div class="adressen">
 <div class="blok"><h3>Amsterdam</h3><p>Hoek van Hollandstraat 43-4<br>1059 ES Amsterdam</p><p>Monday, Tuesday and Wednesday</p></div>
-<div class="blok"><h3>The Hague</h3><p>Rietzangerlaan 2a<br>2566 SV The Hague (Vogelwijk)</p><p>Often weekly, and in any case every first Sunday of the month</p></div>
-<div class="blok"><h3>Drenthe</h3><p>Winkelsteeg 5<br>7975 PV Uffelte</p><p>Often at weekends</p></div>
+<div class="blok"><h3>The Hague</h3><p>Rietzangerlaan 2a<br>2566 SV The Hague</p><p>Often weekly, and in any case every first Sunday of the month</p></div>
+<div class="blok"><h3>Drenthe</h3><p>Winkelsteeg 5<br>7975 PV Uffelte</p><p>Often on Friday, Saturday and Sunday</p></div>
 </div>
 
 Chamber of Commerce (KvK) 34340802
