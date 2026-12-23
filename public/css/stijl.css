@@ -2,7 +2,7 @@
 @font-face{font-family:"Lato";src:url("../fonts/lato-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Lato";src:url("../fonts/lato-700.woff2") format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Lato";src:url("../fonts/lato-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
-:root{--mint:#e6ead0;--mint-l:#f3f5e6;--zand:#f9f5ec;--groen:#7b880f;--groen-d:#5c660b;--goud:#b08a52;--goud-d:#7a5d24;--knop:#66710c;--knop-d:#535c09;--tekst:#33352c;--grijs:#5e6152;--lijn:#e6e2d4}
+:root{--mint:#e6e4cf;--mint-l:#f0eddf;--zand:#f9f5ec;--groen:#7b880f;--groen-d:#5c660b;--goud:#b08a52;--goud-d:#7a5d24;--knop:#66710c;--knop-d:#535c09;--tekst:#33352c;--grijs:#5e6152;--lijn:#e6e2d4}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Lato",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--tekst);line-height:1.7;font-size:17.5px;background:#fff}
 .binnen{max-width:1000px;margin:0 auto;padding:0 22px}
@@ -20,7 +20,7 @@ h1,h2,h3,.merk .naam{font-family:"Raleway",sans-serif}
 .menu{display:flex;flex-wrap:wrap;gap:2px 6px;padding-bottom:12px}
 .menu a{white-space:nowrap;text-decoration:none;color:var(--tekst);font-family:"Raleway",sans-serif;font-weight:500;font-size:14px;letter-spacing:1.4px;text-transform:uppercase;padding:6px 8px;border-bottom:2px solid transparent}
 .menu a.actief,.menu a:hover{border-bottom-color:var(--goud);color:var(--goud-d)}
-.held{background:linear-gradient(160deg,var(--zand) 0%,#f2f0dc 45%,#dfe4bd 100%);padding:64px 0 60px;position:relative;overflow:hidden}
+.held{background:linear-gradient(0deg,#66710c 0.0%,#788128 2.1%,#899142 4.2%,#999e59 6.3%,#a7ab6f 8.4%,#b3b782 10.5%,#bfc193 12.6%,#c9caa3 14.7%,#d2d2b1 16.8%,#dad9bd 18.9%,#e1dfc7 21.0%,#e7e4d0 23.1%,#ebe9d7 25.2%,#efecdd 27.3%,#f3efe2 29.4%,#f5f1e6 31.5%,#f7f3e9 33.6%,#f8f4ea 35.7%,#f9f5eb 37.8%,#f9f5ec 39.9%,#f9f5ec 100.0%);padding:64px 0 84px;position:relative;overflow:hidden}
 .held:before{content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.35)}
 .held .binnen{position:relative}
 .heldrij{display:flex;align-items:center;gap:44px}
@@ -33,14 +33,14 @@ h1,h2,h3,.merk .naam{font-family:"Raleway",sans-serif}
 .knop:hover{background:var(--knop-d)}
 .knop.licht{background:transparent;color:var(--knop-d);border:1.5px solid var(--knop)}
 .paginakop{background:var(--mint);padding:34px 0;text-align:center}
-.paginakop{background:linear-gradient(160deg,var(--zand),var(--mint))}
+.paginakop{background:linear-gradient(0deg,#66710c 0.0%,#788128 3.0%,#899142 6.0%,#999e59 9.0%,#a7ab6f 12.0%,#b3b782 15.0%,#bfc193 18.0%,#c9caa3 21.0%,#d2d2b1 24.0%,#dad9bd 27.0%,#e1dfc7 30.0%,#e7e4d0 33.0%,#ebe9d7 36.0%,#efecdd 39.0%,#f3efe2 42.0%,#f5f1e6 45.0%,#f7f3e9 48.0%,#f8f4ea 51.0%,#f9f5eb 54.0%,#f9f5ec 57.0%,#f9f5ec 100.0%);padding-bottom:48px}
 .paginakop h1{color:var(--groen-d);margin:0;font-weight:300;font-size:clamp(26px,4.5vw,40px);letter-spacing:3px;text-transform:uppercase;line-height:1.2}
 .inhoud{padding-top:44px;padding-bottom:56px;max-width:820px}
 .inhoud h2{font-weight:400;font-size:24px;letter-spacing:2px;text-transform:uppercase;margin:46px 0 14px;color:var(--groen-d)}
 .inhoud h2:after{content:"";display:block;width:46px;height:2px;background:var(--goud);margin-top:10px}
 .inhoud > p:first-child{font-size:19px}
 .blokken{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin:10px 0 30px}
-.blok{background:var(--zand);border-radius:4px;padding:24px 24px 22px;border-top:3px solid var(--mint)}
+.blok{background:var(--zand);border-radius:4px;padding:24px 24px 22px;border-top:3px solid var(--knop)}
 .blok h3{margin:0 0 10px;font-weight:500;font-size:16px;letter-spacing:1.6px;text-transform:uppercase}
 .blok p{margin:0}
 .reacties{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
@@ -56,7 +56,7 @@ blockquote cite{display:block;margin-top:10px;font-style:normal;color:var(--grij
 .slotknop{margin-top:38px;text-align:center}
 .score{margin-top:20px;color:var(--grijs);text-align:center}
 .score .sterren{color:var(--goud)}
-.voet{background:linear-gradient(160deg,var(--mint),#dfe4bd);color:var(--tekst);padding:40px 0 34px;font-size:15px;text-align:center}
+.voet{background:linear-gradient(0deg,#66710c 0.0%,#788128 3.1%,#899142 6.2%,#999e59 9.3%,#a7ab6f 12.4%,#b3b782 15.5%,#bfc193 18.6%,#c9caa3 21.7%,#d2d2b1 24.8%,#dad9bd 27.9%,#e1dfc7 31.0%,#e7e4d0 34.1%,#ebe9d7 37.2%,#efecdd 40.3%,#f3efe2 43.4%,#f5f1e6 46.5%,#f7f3e9 49.6%,#f8f4ea 52.7%,#f9f5eb 55.8%,#f9f5ec 58.9%,#f9f5ec 100.0%);color:var(--tekst);padding:40px 0 96px;font-size:15px;text-align:center}
 .voet a{color:var(--knop-d)}
 .voetnaam{font-family:"Raleway",sans-serif;letter-spacing:3px;text-transform:uppercase;font-size:17px;margin:0 0 8px}
 .klein{font-size:13px;color:var(--grijs);max-width:620px;margin:14px auto 0}
