@@ -12,9 +12,9 @@ h1,h2,h3,.merk .naam{font-family:"Raleway",sans-serif}
 .kop{background:#fff;border-bottom:1px solid var(--lijn)}
 .kop .bovenrij{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:8px}
 .merk{text-decoration:none;color:var(--tekst);display:flex;align-items:center;gap:12px}
-.merk svg{width:46px;height:46px;flex:none}
+.merk .logo{width:46px;height:auto;flex:none}
 .merk .tekst{display:flex;flex-direction:column}
-.merk .naam{font-size:23px;font-weight:400;letter-spacing:3px;text-transform:uppercase;line-height:1.2}
+.merk .naam{font-size:26px;font-weight:300;letter-spacing:1px;line-height:1.2}.merk .naam b,.voetnaam b{font-weight:700;color:var(--goud)}
 .merk .sub{font-size:13px;color:var(--grijs);letter-spacing:.3px}
 .taal{font-size:14px;border:1px solid var(--lijn);padding:5px 12px;border-radius:20px;text-decoration:none;color:var(--grijs);white-space:nowrap}
 .menu{display:flex;flex-wrap:wrap;gap:2px 6px;padding-bottom:12px}
@@ -58,7 +58,7 @@ blockquote cite{display:block;margin-top:10px;font-style:normal;color:var(--grij
 .voet{background:linear-gradient(0deg,#66710c 0.0%,#788128 3.1%,#899142 6.2%,#999e59 9.3%,#a7ab6f 12.4%,#b3b782 15.5%,#bfc193 18.6%,#c9caa3 21.7%,#d2d2b1 24.8%,#dad9bd 27.9%,#e1dfc7 31.0%,#e7e4d0 34.1%,#ebe9d7 37.2%,#efecdd 40.3%,#f3efe2 43.4%,#f5f1e6 46.5%,#f7f3e9 49.6%,#f8f4ea 52.7%,#f9f5eb 55.8%,#f9f5ec 58.9%,#f9f5ec 100.0%);color:var(--tekst);padding:40px 0 96px;font-size:15px;text-align:center}
 .voet a{color:var(--knop-d)}
 .voetfig{display:flex;justify-content:center;gap:56px;margin:0 0 14px}.voetfig svg{width:52px;height:46px}
-.voetnaam{font-family:"Raleway",sans-serif;letter-spacing:3px;text-transform:uppercase;font-size:17px;margin:0 0 8px}
+.voetnaam{font-family:"Raleway",sans-serif;letter-spacing:1px;font-size:20px;font-weight:300;margin:0 0 8px}
 .klein{font-size:13px;color:var(--grijs);max-width:620px;margin:14px auto 0}
 @media(max-width:600px){body{font-size:16.5px}.held h1{font-size:31px;letter-spacing:1.5px}.held{padding:52px 0 58px}.merk svg{width:38px;height:38px}.merk .naam{font-size:19px;letter-spacing:2px}.menu a{font-size:13px;letter-spacing:1px;padding:5px 6px}}
 .beeld{margin:28px 0}
