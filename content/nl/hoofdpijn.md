@@ -23,6 +23,7 @@ Ik werk met mensen met:
 
 Hoeveel behandelingen nodig zijn, verschilt per persoon. Eerlijk is eerlijk: vooral bij migraine is resultaat niet bij iedereen te behalen. Na de eerste behandelingen bespreken we samen of het zin heeft om door te gaan.
 
-<p class="let-op"><strong>Eerst naar de huisarts</strong> als je hoofdpijn plotseling en heel hevig is, als het nieuwe hoofdpijn is die anders voelt dan je gewend bent, of als je er ook krachtverlies, problemen met praten of zien, of koorts bij hebt.</p>
 
 <blockquote>"Ik ging hier naartoe met nekklachten en heb na één behandeling al weken geen last meer."<cite>Iris · via Treatwell, december 2026</cite></blockquote>
+
+<p class="noot">Plotselinge, heel hevige of nieuwe hoofdpijn, of hoofdpijn met krachtverlies, moeite met praten of zien, of koorts? Ga dan eerst naar de huisarts.</p>

@@ -7,7 +7,6 @@ knop: Afspraak maken
 ---
 Medische massage kan geheel of gedeeltelijk helpen bij de klachten hieronder. De lijst volgt de indeling van de leerboeken medische massage van het Science of Massage Institute (SOMI).
 
-<p class="let-op"><strong>Belangrijk:</strong> bij aandoeningen van het zenuwstelsel, de inwendige organen, hart en bloedvaten, de longen en de huid werkt medische massage ondersteunend, naast de behandeling door je arts en in overleg met hem of haar. Heb je acute, ernstige of onduidelijke klachten, ga dan eerst naar je huisarts.</p>
 
 ## Zenuwstelsel
 
@@ -142,3 +141,5 @@ Medische massage kan geheel of gedeeltelijk helpen bij de klachten hieronder. De
 - littekens
 
 [Terug naar Behandelingen](/nl/behandelingen/)
+
+<p class="noot">Bij aandoeningen van organen, hart, bloedvaten, longen en huid werkt medische massage ondersteunend, in overleg met je arts. Bij acute of ernstige klachten eerst naar de huisarts.</p>
