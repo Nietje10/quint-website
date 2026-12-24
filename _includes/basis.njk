@@ -16,7 +16,7 @@
 {% if site.concept %}<div class="concept">{% if taal == "nl" %}Voorlopige versie, nog niet af. Gele stukjes moet Quint nog invullen.{% else %}Draft version, not finished. Yellow parts still need to be filled in.{% endif %}</div>{% endif %}
 <header class="kop">
   <div class="binnen bovenrij">
-    <a class="merk" href="/{{ taal }}/"><svg viewBox="0 0 48 48" fill="none" stroke="#8a6a2e" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="24" cy="11" r="3.2"/><path d="M24 17v14"/><path d="M24 22c-4-1-7-3.5-9-7M24 22c4-1 7-3.5 9-7"/><path d="M24 31c-3-5-8-7-13-7 1 6 6 10 13 10s12-4 13-10c-5 0-10 2-13 7z"/><path d="M8 40h32"/></svg><span class="tekst"><span class="naam">{{ site.naam }}</span><span class="sub">{% if taal == "nl" %}{{ site.ondertitel_nl }}{% else %}{{ site.ondertitel_en }}{% endif %}</span></span></a>
+    <a class="merk" href="/{{ taal }}/"><img class="logo" src="/img/logo-q.svg" alt="" width="46" height="47"><span class="tekst"><span class="naam">Body<b>QS</b></span><span class="sub">{% if taal == "nl" %}{{ site.ondertitel_nl }}{% else %}{{ site.ondertitel_en }}{% endif %}</span></span></a>
     <a class="taal" href="{{ tegenhanger }}">{% if taal == "nl" %}English{% else %}Nederlands{% endif %}</a>
   </div>
   <nav class="binnen menu">{% for m in menu[taal] %}<a href="{{ m.url }}"{% if m.url == page.url %} class="actief"{% endif %}>{{ m.titel }}</a>{% endfor %}</nav>
@@ -42,7 +42,7 @@
 </main>
 <footer class="voet"><div class="binnen">
   <p class="voetfig"><svg viewBox="4 4 40 38" fill="none" stroke="#8a6a2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="11" r="3.2"/><path d="M24 17v14"/><path d="M24 22c-4-1-7-3.5-9-7M24 22c4-1 7-3.5 9-7"/><path d="M24 31c-3-5-8-7-13-7 1 6 6 10 13 10s12-4 13-10c-5 0-10 2-13 7z" fill="#fff"/><path d="M8 40h32"/></svg><svg viewBox="4 4 40 38" fill="none" stroke="#8a6a2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="10" r="3.2"/><path d="M24 16v15"/><path d="M24 23L15 13M24 23L33 13"/><path d="M24 31c-3-5-8-7-13-7 1 6 6 10 13 10s12-4 13-10c-5 0-10 2-13 7z" fill="#fff"/><path d="M8 40h32"/></svg></p>
-  <p class="voetnaam">{{ site.naam }}</p>
+  <p class="voetnaam">Body<b>QS</b></p>
   <p>{% if taal == "nl" %}Bellen of sms{% else %}Call or text{% endif %}: <span data-c="{{ site.telefoon_code }}" data-soort="tel">{% if taal == "nl" %}(nummer verschijnt hier){% else %}(number appears here){% endif %}</span> · {% if taal == "nl" %}Mail{% else %}Email{% endif %}: <span data-c="{{ site.mail_code }}" data-soort="mail">{% if taal == "nl" %}(mailadres verschijnt hier){% else %}(email address appears here){% endif %}</span></p>
   <p class="klein">Amsterdam · {% if taal == "nl" %}Den Haag{% else %}The Hague{% endif %} · Drenthe · KvK {{ site.kvk }}</p>
 </div></footer>
