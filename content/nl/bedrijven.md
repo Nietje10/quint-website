@@ -53,4 +53,3 @@ Voor een event of een terugkerende afspraak maak ik graag een offerte op maat.
 
 Stuur een mail met wat voor bedrijf het is, hoeveel mensen er zijn en wat je in gedachten hebt. Dan neem ik contact met je op.
 
-<p class="let-op"><strong>Belangrijk:</strong> stoelmassage en workshops vervangen geen behandeling door een arts, fysiotherapeut of bedrijfsarts. Heeft iemand een ernstige of onduidelijke klacht, dan is de huisarts het eerste adres.</p>

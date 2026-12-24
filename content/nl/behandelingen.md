@@ -52,4 +52,3 @@ Voor sporters die sneller willen herstellen en hun prestatieniveau willen optima
 
 Een massage van het hele lichaam, gericht op het in balans brengen van je sympathische en parasympathische zenuwstelsel. Dat evenwicht speelt een belangrijke rol in je gezondheid. Zo kom je tot rust en laat je spanning los. Goed bij stress en als je lijf even niets anders hoeft.
 
-<p class="let-op"><strong>Belangrijk:</strong> medische massage vervangt geen behandeling door een arts of fysiotherapeut. Heb je een ernstige of onduidelijke klacht, overleg dan eerst met je huisarts. Daarna ben je van harte welkom voor een medische massage.</p>
