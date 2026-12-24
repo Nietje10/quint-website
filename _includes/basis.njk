@@ -6,6 +6,9 @@
 <title>{{ title }} · {{ site.naam }}</title>
 <meta name="description" content="{{ beschrijving }}">
 {% if site.concept %}<meta name="robots" content="noindex,nofollow">{% endif %}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/css/stijl.css">
 </head>
 <body>
@@ -38,10 +41,10 @@
 {% if knop %}<p class="slotknop"><a class="knop" href="{{ afspraak }}">{{ knop }}</a></p>{% endif %}
 </main>
 <footer class="voet"><div class="binnen">
+  <p class="voetfig"><svg viewBox="4 4 40 38" fill="none" stroke="#8a6a2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="11" r="3.2"/><path d="M24 17v14"/><path d="M24 22c-4-1-7-3.5-9-7M24 22c4-1 7-3.5 9-7"/><path d="M24 31c-3-5-8-7-13-7 1 6 6 10 13 10s12-4 13-10c-5 0-10 2-13 7z" fill="#fff"/><path d="M8 40h32"/></svg><svg viewBox="4 4 40 38" fill="none" stroke="#8a6a2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="10" r="3.2"/><path d="M24 16v15"/><path d="M24 23L15 13M24 23L33 13"/><path d="M24 31c-3-5-8-7-13-7 1 6 6 10 13 10s12-4 13-10c-5 0-10 2-13 7z" fill="#fff"/><path d="M8 40h32"/></svg></p>
   <p class="voetnaam">{{ site.naam }}</p>
   <p>{% if taal == "nl" %}Bellen of sms{% else %}Call or text{% endif %}: <span data-c="{{ site.telefoon_code }}" data-soort="tel">{% if taal == "nl" %}(nummer verschijnt hier){% else %}(number appears here){% endif %}</span> · {% if taal == "nl" %}Mail{% else %}Email{% endif %}: <span data-c="{{ site.mail_code }}" data-soort="mail">{% if taal == "nl" %}(mailadres verschijnt hier){% else %}(email address appears here){% endif %}</span></p>
   <p class="klein">Amsterdam · {% if taal == "nl" %}Den Haag{% else %}The Hague{% endif %} · Drenthe · KvK {{ site.kvk }}</p>
-  <p class="klein">{% if taal == "nl" %}Medische massage vervangt geen behandeling door een arts of fysiotherapeut. Twijfel je, overleg dan eerst met je huisarts.{% else %}Medical massage does not replace treatment by a doctor or physiotherapist. If in doubt, please consult your GP first.{% endif %}</p>
 </div></footer>
 <script src="/js/contact.js"></script>
 </body>
