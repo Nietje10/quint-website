@@ -45,6 +45,7 @@ h1,h2,h3,.merk .naam{font-family:"Raleway",sans-serif}
 .reacties{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
 blockquote{margin:0;background:var(--mint-l);border-radius:4px;padding:22px 24px;font-style:italic;font-size:17px}
 blockquote cite{display:block;margin-top:10px;font-style:normal;color:var(--grijs);font-size:14px;letter-spacing:1px;text-transform:uppercase}
+.noot{font-size:13.5px;line-height:1.55;color:var(--grijs);margin:40px 0 0}
 .let-op{background:var(--zand);border-left:3px solid var(--goud);padding:16px 20px;border-radius:2px;font-size:16px}
 .todo{background:#fff1a8;padding:1px 6px;border-radius:3px;font-size:.9em;font-style:normal;text-transform:none;letter-spacing:0}
 .foto{background:linear-gradient(150deg,var(--zand),var(--mint));border-radius:4px;padding:56px 20px;text-align:center;color:var(--grijs);font-size:15px;margin:26px 0}
