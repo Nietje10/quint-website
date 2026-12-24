@@ -7,7 +7,6 @@ knop: Book an appointment
 ---
 Medical massage can help, completely or partially, with the conditions below. The list follows the structure of the medical massage textbooks of the Science of Massage Institute (SOMI).
 
-<p class="let-op"><strong>Important:</strong> for disorders of the nervous system, the internal organs, the heart and blood vessels, the lungs and the skin, medical massage is supportive, alongside the treatment by your doctor and in consultation with them. If you have acute, serious or unclear symptoms, see your GP first.</p>
 
 ## Nervous system
 
@@ -142,3 +141,5 @@ Medical massage can help, completely or partially, with the conditions below. Th
 - scars
 
 [Back to Treatments](/en/treatments/)
+
+<p class="noot">For disorders of the organs, heart, blood vessels, lungs and skin, medical massage is supportive, in consultation with your doctor. With acute or serious symptoms, see your GP first.</p>

@@ -25,4 +25,4 @@ How many treatments you need differs from person to person. To be honest: especi
 
 <blockquote>"I came here with neck problems, and after one treatment I have had no trouble for weeks."<cite>Iris · via Treatwell, December 2026 (translated from Dutch)</cite></blockquote>
 
-<p class="let-op"><strong>See your GP first</strong> if your headache is sudden and very severe, if it is a new kind of headache that feels different from what you are used to, or if it comes with weakness, trouble speaking or seeing, or fever.</p>
+<p class="noot">Sudden, very severe or new headache, or a headache with weakness, trouble speaking or seeing, or fever? See your GP first.</p>
