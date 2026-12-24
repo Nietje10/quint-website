@@ -21,3 +21,9 @@ Je vindt me op drie plekken:
 - **Uffelte (Drenthe)**: vaak op vrijdag, zaterdag en zondag
 
 De adressen staan op de [contactpagina](/nl/contact/).
+
+## In de pers
+
+In 2018 stond ik op de voorkant van *Sportzorgmasseur*, het vakblad van het NGS, met een portret over mijn werk als sportzorgmasseur bij het Nederlands Dans Theater:
+
+<blockquote>"Ik zie massage als een soort APK voor het lichaam."<cite>Sportzorgmasseur (NGS), nr. 2, juni 2018</cite></blockquote>
