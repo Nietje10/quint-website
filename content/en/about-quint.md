@@ -21,3 +21,9 @@ You can find me in three places:
 - **Uffelte (Drenthe)**: often on Friday, Saturday and Sunday
 
 The addresses are on the [contact page](/en/contact/).
+
+## In the press
+
+In 2018 I was on the cover of *Sportzorgmasseur*, the trade magazine of the NGS (Dutch Society for Sports Massage), with a profile of my work as a sports care massage therapist at the Nederlands Dans Theater (Netherlands Dance Theatre):
+
+<blockquote>"I see massage as a kind of MOT for the body."<cite>Sportzorgmasseur (NGS), no. 2, June 2018 (in Dutch)</cite></blockquote>
