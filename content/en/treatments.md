@@ -52,4 +52,3 @@ For athletes who want to recover faster and optimise their performance. I have 1
 
 A full-body massage aimed at balancing your sympathetic and parasympathetic nervous system. That balance plays an important role in your health. So you can unwind and let go of tension. Good for stress, and for when your body needs a break.
 
-<p class="let-op"><strong>Important:</strong> medical massage does not replace treatment by a doctor or physiotherapist. If you have a serious or unclear complaint, please consult your GP first. After that you are very welcome for a medical massage.</p>

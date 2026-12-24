@@ -53,4 +53,3 @@ For an event or a recurring arrangement I am happy to make a quote to measure.
 
 Send an email saying what kind of company it is, how many people and what you have in mind, and I will get in touch.
 
-<p class="let-op"><strong>Important:</strong> chair massage and workshops do not replace treatment by a doctor, physiotherapist or occupational health doctor. Anyone with a serious or unclear complaint should see their GP first.</p>
