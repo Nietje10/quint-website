@@ -42,7 +42,7 @@ Every treatment ends with exercises for at home: self-massage, stretches or smal
 
 Quint is a Certified Medical Massage Practitioner (CMMP), trained at the Science of Massage Institute (SOMI) in the United States.
 
-<figure class="beeld smal"><img src="/img/certificaat-cmmp.jpg" alt="Certified Medical Massage Practitioner certificate from The Science of Massage Institute USA, issued to Quint Snel" width="1100" height="855" loading="lazy"><figcaption>My Certified Medical Massage Practitioner certificate</figcaption></figure>
+<figure class="beeld smal"><img src="/img/certificaat-cmmp.jpg" alt="Certified Medical Massage Practitioner certificate from The Science of Massage Institute USA, issued to Quint Snel" width="1100" height="855" loading="lazy"><figcaption>Quint's Certified Medical Massage Practitioner certificate</figcaption></figure>
 
 ## Sports massage
 
