@@ -5,7 +5,7 @@ tegenhanger: /nl/bedrijven/
 beschrijving: Chair massage at work and workshops on self-massage and posture for teams, in offices, hotels and at events.
 knop: Request a quote
 ---
-A lot of work is done sitting behind a screen, or standing and lifting. Necks, shoulders and backs pay the price. I come to your company with chair massage and short workshops in which your team learns how to release tension themselves. Right at work, with the chair and desk that are already there.
+A lot of work is done sitting behind a screen, or standing and lifting. Necks, shoulders and backs pay the price. Quint comes to your company with chair massage and short workshops in which your team learns how to release tension themselves. Right at work, with the chair and desk that are already there.
 
 <figure class="beeld"><img src="/img/bureau-zelfmassage.jpg" alt="Quint at a desk with a laptop, massaging his jaw and neck with one hand" width="1400" height="1050" loading="lazy"><figcaption>Self-massage at the computer</figcaption></figure>
 
@@ -49,7 +49,7 @@ A regular yoga class for your team, at the office or another place that suits yo
 <div class="blok"><h3>Yoga class</h3><p>€200 per class, excl. VAT. Travel costs apply outside Amsterdam.</p></div>
 </div>
 
-For an event or a recurring arrangement I am happy to make a quote to measure.
+For an event or a recurring arrangement he is happy to make a quote to measure.
 
-Send an email saying what kind of company it is, how many people and what you have in mind, and I will get in touch.
+Send an email saying what kind of company it is, how many people and what you have in mind, and he will get in touch.
 

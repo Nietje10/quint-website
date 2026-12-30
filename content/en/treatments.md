@@ -7,9 +7,9 @@ knop: Book an appointment
 ---
 ## Medical massage
 
-Medical massage is massage as a treatment for a specific complaint. I look for cues in your body that point to the causes, in skin, muscles, tendons, connective tissue, nerves and periosteum. These are often somewhere other than where you feel the pain. I also look at how the complaint relates to your posture and daily life. Then I treat it in a targeted way, with many kinds of massage techniques (listed below). Through touch, we send calming impulses from the areas of pain and cause to your nervous system and brain, so tension and pain can ease.
+Medical massage is massage as a treatment for a specific complaint. Quint looks for cues in your body that point to the causes, in skin, muscles, tendons, connective tissue, nerves and periosteum. These are often somewhere other than where you feel the pain. He also looks at how the complaint relates to your posture and daily life. Then he treats it in a targeted way, with many kinds of massage techniques (listed below). Through touch, we send calming impulses from the areas of pain and cause to your nervous system and brain, so tension and pain can ease.
 
-Techniques I use within medical massage:
+Techniques he uses within medical massage:
 
 - segment-reflex massage
 - connective tissue massage
@@ -40,13 +40,13 @@ See also the [extensive list of conditions](/en/conditions/) that medical massag
 
 Every treatment ends with exercises for at home: self-massage, stretches or small changes in how you sit, stand or work. That way you contribute to the result yourself.
 
-I am a Certified Medical Massage Practitioner (CMMP), trained at the Science of Massage Institute (SOMI) in the United States.
+Quint is a Certified Medical Massage Practitioner (CMMP), trained at the Science of Massage Institute (SOMI) in the United States.
 
 <figure class="beeld smal"><img src="/img/certificaat-cmmp.jpg" alt="Certified Medical Massage Practitioner certificate from The Science of Massage Institute USA, issued to Quint Snel" width="1100" height="855" loading="lazy"><figcaption>My Certified Medical Massage Practitioner certificate</figcaption></figure>
 
 ## Sports massage
 
-For athletes who want to recover faster and optimise their performance. I have 15 years of experience in top-level sport. Taping is of course also available. Do you have a sports injury? Then medical massage is the treatment.
+For athletes who want to recover faster and optimise their performance. He has 15 years of experience in top-level sport. Taping is of course also available. Do you have a sports injury? Then medical massage is the treatment.
 
 ## Relaxation massage
 

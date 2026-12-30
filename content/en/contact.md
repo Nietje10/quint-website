@@ -4,7 +4,7 @@ permalink: /en/contact/
 tegenhanger: /nl/contact/
 beschrijving: Contact, addresses and booking in Amsterdam, The Hague and Uffelte.
 ---
-You book directly with me. Send a text message or an email with your name, what is bothering you, and which location and days suit you. Prefer to talk first? Feel free to call.
+You book directly with Quint. Send a text message or an email with your name, what is bothering you, and which location and days suit you. Prefer to talk first? Feel free to call.
 
 - Call or text: <span data-c="NzE2NDMxNDE2MTMr" data-soort="tel">(number appears here)</span>
 - Email: <span data-c="bW9jLmxpYW1nQGtjaXVxdG5pdXE=" data-soort="mail">(email address appears here)</span>

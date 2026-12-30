@@ -5,7 +5,7 @@ tegenhanger: /nl/
 beschrijving: Medical massage and Micro-Yoga in Amsterdam, The Hague and Drenthe. Specialised in headaches.
 held:
   kop: Less pain, more space. And learn how to maintain it yourself.
-  tekst: Medical massage and Micro-Yoga in Amsterdam, The Hague and Drenthe. I treat your complaint and teach you simple exercises and self-massage that fit into your everyday life.
+  tekst: Medical massage and Micro-Yoga in Amsterdam, The Hague and Drenthe. Quint treats your complaint and teaches you simple exercises and self-massage that fit into your everyday life.
   tweede: See treatments
   tweede_url: /en/treatments/
 ---
@@ -17,7 +17,7 @@ held:
 
 ## Why Quint
 
-The treatment method is unique, well founded and comfortable to undergo. After your treatment you go home with exercises that suit you. They take no extra time: you do them during what you are already doing, so that you can maintain the results yourself and release tension yourself too. The goal is that you do not become dependent on me.
+The treatment method is unique, well founded and comfortable to undergo. After your treatment you go home with exercises that suit you. They take no extra time: you do them during what you are already doing, so that you can maintain the results yourself and release tension yourself too. The goal is that you do not become dependent on him.
 
 <figure class="beeld"><img src="/img/micro-yoga-rekken.jpg" alt="Micro-Yoga: a stretch on the yoga mat with a small roll under the pelvis" width="1105" height="427"><figcaption>Stretching with a simple tool</figcaption></figure>
 

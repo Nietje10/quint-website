@@ -7,7 +7,7 @@ knop: Plan an introduction
 ---
 With Micro-Yoga you do exercises that suit you exactly, without spending extra time on them. For example by using gravity for relaxing self-massage, stretching and posture exercises during what you are already doing: sitting, standing, walking and lying down. That way you restore and maintain your body, release tension and stay supple during your everyday life.
 
-I developed Micro-Yoga myself, out of a need for efficiency: in timing, in time, in comfort and in effect. Because the exercises fit into your day, you keep doing them naturally. It becomes a way of life.
+Quint developed Micro-Yoga himself, out of a need for efficiency: in timing, in time, in comfort and in effect. Because the exercises fit into your day, you keep doing them naturally. It becomes a way of life.
 
 Micro-Yoga is available as personal training, group workshops and yoga classes.
 

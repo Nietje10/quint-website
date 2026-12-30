@@ -5,9 +5,9 @@ tegenhanger: /nl/hoofdpijn/
 beschrijving: Medical massage for headaches and migraine in Amsterdam, The Hague and Drenthe.
 knop: Book an appointment
 ---
-Headaches are my speciality. Many headaches are linked to tension in the neck, shoulders, jaw and upper back. That is where my treatment starts.
+Headaches are Quint's speciality. Many headaches are linked to tension in the neck, shoulders, jaw and upper back. That is where his treatment starts.
 
-I work with people who have:
+Quint works with people who have:
 
 - tension-type headaches
 - chronic headaches
@@ -17,8 +17,8 @@ I work with people who have:
 ## How a treatment works
 
 1. We talk about your complaints: when the headache comes, how long it lasts and what makes it better or worse.
-2. I look at your posture and the tension in your neck, shoulders and jaw.
-3. I treat it in a targeted way with medical massage.
+2. He looks at your posture and the tension in your neck, shoulders and jaw.
+3. He treats it in a targeted way with medical massage.
 4. You take home exercises and self-massage, so you can deal with an oncoming headache yourself.
 
 How many treatments you need differs from person to person. To be honest: especially with migraine, results are not possible for everyone. After the first treatments we decide together whether it makes sense to continue.
