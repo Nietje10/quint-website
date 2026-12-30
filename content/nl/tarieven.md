@@ -6,4 +6,4 @@ beschrijving: Tarieven van medische massage, sportmassage, ontspanningsmassage e
 prijzen_tonen: true
 knop: Afspraak maken
 ---
-Een afspraak maak je rechtstreeks met mij: stuur een sms of een mail. Liever eerst even overleggen? Bellen mag ook. De gegevens staan op de [contactpagina](/nl/contact/) en onderaan elke pagina.
+Een afspraak maak je rechtstreeks met Quint: stuur een sms of een mail. Liever eerst even overleggen? Bellen mag ook. De gegevens staan op de [contactpagina](/nl/contact/) en onderaan elke pagina.

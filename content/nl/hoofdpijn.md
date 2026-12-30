@@ -5,9 +5,9 @@ tegenhanger: /en/headaches/
 beschrijving: Medische massage bij hoofdpijn en migraine in Amsterdam, Den Haag en Drenthe.
 knop: Afspraak maken
 ---
-Hoofdpijn is mijn specialisme. Veel hoofdpijn hangt samen met spanning in de nek, de schouders, de kaak en de bovenrug. Daar begint mijn behandeling.
+Hoofdpijn is het specialisme van Quint. Veel hoofdpijn hangt samen met spanning in de nek, de schouders, de kaak en de bovenrug. Daar begint zijn behandeling.
 
-Ik werk met mensen met:
+Quint werkt met mensen met:
 
 - spanningshoofdpijn
 - chronische hoofdpijn
@@ -17,8 +17,8 @@ Ik werk met mensen met:
 ## Hoe een behandeling gaat
 
 1. We bespreken je klachten: wanneer de hoofdpijn komt, hoe lang en wat het erger of beter maakt.
-2. Ik onderzoek je houding en de spanning in nek, schouders en kaak.
-3. Ik behandel gericht met medische massage.
+2. Hij onderzoekt je houding en de spanning in nek, schouders en kaak.
+3. Hij behandelt gericht met medische massage.
 4. Je krijgt oefeningen en zelfmassage mee, zodat je een opkomende hoofdpijn zelf kunt opvangen.
 
 Hoeveel behandelingen nodig zijn, verschilt per persoon. Eerlijk is eerlijk: vooral bij migraine is resultaat niet bij iedereen te behalen. Na de eerste behandelingen bespreken we samen of het zin heeft om door te gaan.

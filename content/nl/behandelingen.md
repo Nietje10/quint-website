@@ -7,9 +7,9 @@ knop: Afspraak maken
 ---
 ## Medische massage
 
-Medische massage is massage als behandeling van een concrete klacht. Ik zoek naar lichaamsaanwijzingen die op oorzaken duiden, in huid, spieren, pezen, bindweefsel, zenuwen en botvlies. Die liggen vaak ergens anders dan waar je de pijn voelt. Ook kijk ik hoe de klacht samenhangt met je houding en je dagelijks leven. Daarna behandel ik gericht, met allerlei soorten massagetechnieken (hieronder benoemd). Via aanraking communiceren we rustgevende impulsen in pijn- en oorzaakgebieden naar je zenuwstelsel en hersenen, zodat spanning en pijn kunnen afnemen.
+Medische massage is massage als behandeling van een concrete klacht. Quint zoekt naar lichaamsaanwijzingen die op oorzaken duiden, in huid, spieren, pezen, bindweefsel, zenuwen en botvlies. Die liggen vaak ergens anders dan waar je de pijn voelt. Ook kijkt hij hoe de klacht samenhangt met je houding en je dagelijks leven. Daarna behandelt hij gericht, met allerlei soorten massagetechnieken (hieronder benoemd). Via aanraking communiceren we rustgevende impulsen in pijn- en oorzaakgebieden naar je zenuwstelsel en hersenen, zodat spanning en pijn kunnen afnemen.
 
-Technieken die ik binnen medische massage gebruik:
+Technieken die hij binnen medische massage gebruikt:
 
 - segmentale reflexmassage
 - bindweefselmassage
@@ -40,13 +40,13 @@ Bekijk ook de [uitgebreide lijst van klachten](/nl/klachten/) waarbij medische m
 
 Elke behandeling sluit af met oefeningen voor thuis: zelfmassage, rekoefeningen of kleine aanpassingen in hoe je zit, staat of werkt. Zo werk je zelf mee aan het resultaat.
 
-Ik ben Certified Medical Massage Practitioner (CMMP), opgeleid bij het Science of Massage Institute (SOMI) in de Verenigde Staten.
+Quint is Certified Medical Massage Practitioner (CMMP), opgeleid bij het Science of Massage Institute (SOMI) in de Verenigde Staten.
 
 <figure class="beeld smal"><img src="/img/certificaat-cmmp.jpg" alt="Certificaat Certified Medical Massage Practitioner van The Science of Massage Institute USA, op naam van Quint Snel" width="1100" height="855" loading="lazy"><figcaption>Mijn certificaat Certified Medical Massage Practitioner</figcaption></figure>
 
 ## Sportmassage
 
-Voor sporters die sneller willen herstellen en hun prestatieniveau willen optimaliseren. Ik heb 15 jaar ervaring in de topsport. Ook tapen is natuurlijk mogelijk. Heb je een sportblessure? Dan is medische massage de behandeling.
+Voor sporters die sneller willen herstellen en hun prestatieniveau willen optimaliseren. Hij heeft 15 jaar ervaring in de topsport. Ook tapen is natuurlijk mogelijk. Heb je een sportblessure? Dan is medische massage de behandeling.
 
 ## Ontspanningsmassage
 

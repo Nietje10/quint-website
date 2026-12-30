@@ -5,7 +5,7 @@ tegenhanger: /en/companies/
 beschrijving: Stoelmassage op de werkplek en workshops zelfmassage en houding voor teams, op kantoor, in hotels en op events.
 knop: Offerte aanvragen
 ---
-Veel werk gebeurt zittend, achter een scherm of juist staand en tillend. Daar krijgen nek, schouders en rug het zwaar van. Ik kom naar je bedrijf met stoelmassage en met korte workshops waarin je team leert hoe ze zelf spanning kwijtraken. Op de werkvloer, met de stoel en het bureau die er al staan.
+Veel werk gebeurt zittend, achter een scherm of juist staand en tillend. Daar krijgen nek, schouders en rug het zwaar van. Quint komt naar je bedrijf met stoelmassage en met korte workshops waarin je team leert hoe ze zelf spanning kwijtraken. Op de werkvloer, met de stoel en het bureau die er al staan.
 
 <figure class="beeld"><img src="/img/bureau-zelfmassage.jpg" alt="Quint aan een bureau met een laptop, hij masseert met één hand zijn kaak en nek" width="1400" height="1050" loading="lazy"><figcaption>Zelfmassage achter de computer</figcaption></figure>
 
@@ -49,7 +49,7 @@ Een vaste yogales voor je team, op kantoor of op een andere plek die bij jullie 
 <div class="blok"><h3>Yogales</h3><p>€200 per les, excl. btw. Buiten Amsterdam komen er reiskosten bij.</p></div>
 </div>
 
-Voor een event of een terugkerende afspraak maak ik graag een offerte op maat.
+Voor een event of een terugkerende afspraak maakt hij graag een offerte op maat.
 
-Stuur een mail met wat voor bedrijf het is, hoeveel mensen er zijn en wat je in gedachten hebt. Dan neem ik contact met je op.
+Stuur een mail met wat voor bedrijf het is, hoeveel mensen er zijn en wat je in gedachten hebt. Dan neemt hij contact met je op.
 

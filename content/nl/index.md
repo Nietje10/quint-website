@@ -5,7 +5,7 @@ tegenhanger: /en/
 beschrijving: Medische massage en Micro-Yoga in Amsterdam, Den Haag en Drenthe. Gespecialiseerd in hoofdpijn.
 held:
   kop: Minder pijn, meer ruimte. En leren hoe je dat zelf onderhoudt.
-  tekst: Medische massage en Micro-Yoga in Amsterdam, Den Haag en Drenthe. Ik behandel je klacht en leer je eenvoudige oefeningen en zelfmassage die je in je gewone dag doet.
+  tekst: Medische massage en Micro-Yoga in Amsterdam, Den Haag en Drenthe. Quint behandelt je klacht en leert je eenvoudige oefeningen en zelfmassage die je in je gewone dag doet.
   tweede: Bekijk de behandelingen
   tweede_url: /nl/behandelingen/
 ---
@@ -17,7 +17,7 @@ held:
 
 ## Waarom bij Quint
 
-De behandelmethode is uniek, goed onderbouwd en comfortabel om te ondergaan. Na de behandeling ga je naar huis met oefeningen die bij jou passen. Daar heb je geen extra tijd voor nodig: je doet ze tijdens wat je toch al doet, zodat je de resultaten zelf kunt onderhouden en spanning ook zelf weer kunt loslaten. Het doel is dat je niet van mij afhankelijk wordt.
+De behandelmethode is uniek, goed onderbouwd en comfortabel om te ondergaan. Na de behandeling ga je naar huis met oefeningen die bij jou passen. Daar heb je geen extra tijd voor nodig: je doet ze tijdens wat je toch al doet, zodat je de resultaten zelf kunt onderhouden en spanning ook zelf weer kunt loslaten. Het doel is dat je niet van hem afhankelijk wordt.
 
 <figure class="beeld"><img src="/img/micro-yoga-rekken.jpg" alt="Micro-Yoga: rekoefening op de yogamat met een rolletje onder het bekken" width="1105" height="427"><figcaption>Rekken met een eenvoudig hulpmiddel</figcaption></figure>
 
